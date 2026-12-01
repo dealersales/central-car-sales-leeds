@@ -844,8 +844,8 @@
   function val(name){ var el = form.querySelector('[name="'+name+'"]'); return el ? el.value.trim().toLowerCase() : ''; }
   function apply(){
     var make = val('make'), model = val('model'),
-        min = parseInt(val('minPrice') || '0', 10) || 0,
-        max = parseInt(val('maxPrice') || '0', 10) || 0;
+        min = parseInt(val('min_price') || '0', 10) || 0,
+        max = parseInt(val('max_price') || '0', 10) || 0;
     cards.forEach(function(c){
       var ok = true;
       if (make && c.dataset.make !== make) ok = false;
