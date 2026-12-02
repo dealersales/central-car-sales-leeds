@@ -87,3 +87,27 @@ iframe[class*="lazyload"] { background: #f0f3f5; }
 header[id^=header]{background-color:#7a0c0c !important}
 #nav nav li.dropdown .dropdown-menu,#nav nav .dropdown .dropdown-menu{background-color:#7a0c0c !important}
 #nav nav .dropdown .dropdown-toggle.show{background-color:#8d1111 !important}
+
+
+/* ---- Central Car Sales build fixes (Woody, 2 Dec 2026) ---- */
+
+/* Stock cards: photos are uploaded at whatever ratio the dealer's phone produced, so a
+   row of three cards had three different picture heights. Force the 3:2 Carro
+   export ratio and crop, so every card in a row lines up. */
+.vehicle .img{position:relative;aspect-ratio:3/2;overflow:hidden;background:#f2f2f2}
+.vehicle .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Open FAQ item: solid red with white text (was a pale 25% red wash). */
+.accordion{--bs-accordion-active-bg:#c81616;--bs-accordion-active-color:#fff}
+.accordion-button:not(.collapsed){background-color:#c81616;color:#fff}
+.accordion-button:not(.collapsed)::after{filter:brightness(0) invert(1)}
+.accordion-button:focus{box-shadow:none;border-color:transparent}
+
+/* White button with red text, for CTAs sitting on a dark red panel. */
+.btn-white-red{background-color:#fff;color:#b31515;border:1px solid #fff;font-weight:600}
+.btn-white-red:hover,.btn-white-red:focus{background-color:#ffe9e9;color:#8d1111;border-color:#ffe9e9}
+
+/* Review cards */
+.review-card{height:100%}
+.review-stars{color:#e8b400;letter-spacing:2px}
+.review-card blockquote{margin:0}
