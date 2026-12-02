@@ -1,17 +1,17 @@
 # Central Car Sales
 
-> Central Car Sales is an independent used car dealer in Leeds, West Yorkshire. We arrange finance through Car Finance 24/7 (a credit broker, not a lender), with the rate quoted to each customer, and we welcome part exchange, and include a minimum 6-month warranty with every car.
+> Central Car Sales is an independent used car dealer in Leeds, West Yorkshire. We offer finance at a rate quoted to you personally (subject to status) and welcome part exchange, and include a minimum 6-month warranty with every car.
 
-Based at Penraevon Avenue, Leeds LS7 2AU, we also buy cars outright and part-exchange. Finance is arranged through Car Finance 24/7, a credit broker and not a lender; we are a credit broker, not a lender.
+Based at 2 Penraevon Avenue, Leeds LS7 2AU, we also buy cars outright and part-exchange. Finance is arranged through a panel of lenders, and we are a credit broker, not a lender.
 
 ## Key pages
 
 - [Home](https://www.centralcarsalesleeds.co.uk/): current stock overview, latest arrivals and highlights
 - [Stock](https://www.centralcarsalesleeds.co.uk/stock.php): filter used cars by make, model, body type, fuel, price and mileage
-- [Vehicle finance](https://www.centralcarsalesleeds.co.uk/finance.php): HP and PCP finance, quoted to each customer by Car Finance 24/7
+- [Vehicle finance](https://www.centralcarsalesleeds.co.uk/finance.php): HP and PCP finance from a rate quoted to you personally, representative % APR, subject to status
 - [Sell your car](https://www.centralcarsalesleeds.co.uk/sell-your-car.php): sell or part-exchange your car
-- [Warranty](https://www.centralcarsalesleeds.co.uk/warranty.php): minimum 6-month warranty and 12 or 24 months extended cover
-- [Reviews](https://www.centralcarsalesleeds.co.uk/reviews.php): customer reviews
+- [Warranty](https://www.centralcarsalesleeds.co.uk/warranty.php): minimum 6-month warranty
+- [Reviews](https://www.centralcarsalesleeds.co.uk/reviews.php): verified customer reviews
 - [About us](https://www.centralcarsalesleeds.co.uk/about-us.php): independent dealer serving Leeds, West Yorkshire
 - [Contact](https://www.centralcarsalesleeds.co.uk/contact.php): call 0113 3181229 or visit our Leeds showroom
 - [FAQ](https://www.centralcarsalesleeds.co.uk/faq.php): buying, finance, warranty and part exchange questions
@@ -21,10 +21,10 @@ Based at Penraevon Avenue, Leeds LS7 2AU, we also buy cars outright and part-exc
 
 ## Company details
 
-- Name: Central Car Sales Leeds
+- Name: Central Car Sales Leeds Limited
 - Company number: 11272689
 - FCA number: 816529
-- Address: Penraevon Avenue, Leeds LS7 2AU
+- Address: 2 Penraevon Avenue, Leeds LS7 2AU
 - Phone: 0113 3181229
 - Email: ccsleeds2000@hotmail.com
 - Opening hours:

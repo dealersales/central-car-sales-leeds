@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-template="parkside-southcoates">
 <head>
     <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Hand-picked used cars for sale in Leeds from Central Car Sales. Every car prepared and inspected, part exchange welcome and straightforward, no-pressure service.">
+    <meta name="description" content="Used car dealer in Leeds. Quality used cars, finance a rate quoted to you personally, part exchange and friendly local service.">
     <meta name="author" content="Central Car Sales">
     <meta name="theme-color" content="black">
     <title>Used Cars for Sale in Leeds | Central Car Sales</title>
@@ -19,36 +19,35 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="dns-prefetch" href="https://stockimages.lon1.cdn.digitaloceanspaces.com">
-    <!-- Self-hosted brand fonts -->
+    <!-- Self-hosted brand font -->
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/muli-latin.woff2" crossorigin>
-    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-latin.woff2" crossorigin>
     <!-- Header logo: the first image painted once the splash has faded -->
     <link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
-        <!-- LCP: preload the homepage hero frame -->
-    <link rel="preload" as="image" href="assets/img/hero/webp/hero-2-1920.webp" fetchpriority="high">
+        <!-- LCP: preload homepage hero background (the first rotating frame in index.php) -->
+    <link rel="preload" as="image" href="assets/hero0.jpg" fetchpriority="high">
         <!-- Bootstrap CSS -->
-    <link href="assets/vendor/bootstrap.min.css?v=1793377866" rel="stylesheet">
+    <link href="assets/vendor/bootstrap.min.css?v=1796211337" rel="stylesheet">
     <!-- Critical CSS -->
-    <link href="css/critical.css?v=1796163517" rel="stylesheet">
+    <link href="css/critical.css?v=1796211459" rel="stylesheet">
     <!-- Custom Styles -->
-    <link href="css/style.css?v=1793957662" rel="stylesheet">
-    <!-- Central Car Sales theme skin (loaded last so it wins) -->
-    <link href="css/theme-central.css?v=1796163816" rel="stylesheet">
+    <link href="css/style-central.css?v=1796211646" rel="stylesheet">
     <!-- Font Awesome (core + solid + brands only) -->
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" onload="this.rel='stylesheet'">
+        <!-- Swiper -->
+    <link rel="preload" as="style" onload="this.rel='stylesheet'" href="assets/vendor/swiper-bundle.min.css?v=1796211337">
             <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Used Cars for Sale in Leeds | Central Car Sales">
-    <meta property="og:description" content="Hand-picked used cars for sale in Leeds from Central Car Sales. Every car prepared and inspected, part exchange welcome and straightforward, no-pressure service.">
+    <meta property="og:description" content="Used car dealer in Leeds. Quality used cars, finance a rate quoted to you personally, part exchange and friendly local service.">
     <meta property="og:url" content="https://dealersales.github.io/central-car-sales-leeds/index.html">
     <meta property="og:site_name" content="Central Car Sales">
     <meta property="og:locale" content="en_GB">
     <meta property="og:image" content="assets/logo.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Used Cars for Sale in Leeds | Central Car Sales">
-    <meta name="twitter:description" content="Hand-picked used cars for sale in Leeds from Central Car Sales. Every car prepared and inspected, part exchange welcome and straightforward, no-pressure service.">
+    <meta name="twitter:description" content="Used car dealer in Leeds. Quality used cars, finance a rate quoted to you personally, part exchange and friendly local service.">
     <meta name="twitter:image" content="assets/logo.png">
     <!-- Organization + Website schema (AutoDealer is our LocalBusiness type) -->
     <script type="application/ld+json">
@@ -64,11 +63,10 @@
                 "logo": "assets/logo.png",
                 "telephone": "++447704470050",
                 "email": "ccsleeds2000@hotmail.com",
-                                "priceRange": "£4,995-£19,995",                "address": {"@type": "PostalAddress", "streetAddress": "Penraevon Avenue", "addressLocality": "Leeds", "addressRegion": "West Yorkshire", "postalCode": "LS7 2AU", "addressCountry": "GB"},
-                                "geo": {"@type": "GeoCoordinates", "latitude": 53.8127, "longitude": -1.5354},
+                                "priceRange": "£4,995-£19,995",                "address": {"@type": "PostalAddress", "streetAddress": "2 Penraevon Avenue", "addressLocality": "Leeds", "addressRegion": "West Yorkshire", "postalCode": "LS7 2AU", "addressCountry": "GB"},
                                 "hasMap": "https://www.google.com/maps/search/?api=1&query=Central%20Car%20Sales%20Leeds%20LS7%202AU",
                 "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"18:00"}],
-                "sameAs": []            },
+                "sameAs": ["https://www.facebook.com/CentralCarSalesLeeds"]            },
             {
                 "@type": "WebSite",
                 "@id": "/#website",
@@ -88,10 +86,10 @@
         ]
     }
     </script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you deliver vehicles to my home?","acceptedAnswer":{"@type":"Answer","text":"Delivery can be arranged by agreement. Please contact us with your postcode and we will confirm the options and cost before you buy."}},{"@type":"Question","name":"Can I get finance on a used car from Central Car Sales?","acceptedAnswer":{"@type":"Answer","text":"Yes. We arrange finance through Car Finance 24/7, a credit broker and not a lender, who work with a panel of lenders. The rate depends on your circumstances. Call us for a quick, no-obligation quote &mdash; it will not affect your credit score."}},{"@type":"Question","name":"Does every car come with a warranty?","acceptedAnswer":{"@type":"Answer","text":"Every vehicle comes with a minimum 6-month warranty, with 12 or 24 months available. Find out more on our warranty page."}},{"@type":"Question","name":"What is the price range of your current stock?","acceptedAnswer":{"@type":"Answer","text":"Our stock ranges from around £4,995 to £19,995, covering economical small cars through to family SUVs and premium models."}},{"@type":"Question","name":"Can I part-exchange or sell my current car?","acceptedAnswer":{"@type":"Answer","text":"Yes. We offer competitive part-exchange and will buy your car outright, whether or not you buy from us. Use our Sell Your Car form and we will price it fairly."}},{"@type":"Question","name":"Are your used cars inspected and safe?","acceptedAnswer":{"@type":"Answer","text":"Our Leeds showroom holds a constantly updating range of family cars, SUVs, hatchbacks and 7-seaters, with new arrivals landing regularly. Every car is HPI checked and given a multi-point inspection before sale, so you can buy with confidence."}}]}</script><script>try{localStorage.setItem("consentMode",JSON.stringify({granted:false,analytics:false,preferences:false,marketing:false}));}catch(e){}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you deliver vehicles to my home?","acceptedAnswer":{"@type":"Answer","text":"Delivery can be arranged by agreement. Please contact us with your postcode and we will confirm the options and cost before you buy."}},{"@type":"Question","name":"Can I get finance on a used car from Central Car Sales?","acceptedAnswer":{"@type":"Answer","text":"Yes. We arrange finance through Car Finance 24/7, a credit broker and not a lender, who work with a panel of lenders. Car finance is available and the rate depends on your circumstances, so call us for a quick, no-obligation quote."}},{"@type":"Question","name":"Does every car come with a warranty?","acceptedAnswer":{"@type":"Answer","text":"Every vehicle comes with a minimum 6-month warranty. Find out more on our warranty page."}},{"@type":"Question","name":"What is the price range of your current stock?","acceptedAnswer":{"@type":"Answer","text":"Our stock ranges from around £4,995 to £19,995, covering economical small cars through to family SUVs and premium models."}},{"@type":"Question","name":"Can I part-exchange or sell my current car?","acceptedAnswer":{"@type":"Answer","text":"Yes. We offer competitive part-exchange and will buy your car outright, whether or not you buy from us. Use our Sell Your Car form and we will price it fairly."}},{"@type":"Question","name":"Are your used cars inspected and safe?","acceptedAnswer":{"@type":"Answer","text":"Our Leeds showroom holds a constantly updating range of family cars, SUVs, hatchbacks and 7-seaters, with new arrivals landing regularly. Every car is HPI checked and given a multi-point inspection before sale, so you can buy with confidence."}}]}</script><script>try{localStorage.setItem("consentMode",JSON.stringify({granted:false,analytics:false,preferences:false,marketing:false}));}catch(e){}</script>
     <meta name="robots" content="noindex,nofollow,noarchive">
 </head>
-<body itemscope itemtype='https://schema.org/WebPage' class='Home '>
+<body itemscope itemtype='https://schema.org/WebPage' class='Home fixed-header'>
 <a class="skip-link" href="#page-main">Skip to main content</a>
 <div id="top"></div>
 
@@ -109,78 +107,85 @@
         })();
 </script>
 
-<header id="header" class="ph-header">
-        <div class="ph-topbar d-none d-lg-block">
-        <div class="container d-flex justify-content-between align-items-center py-2">
-            <div class="d-flex align-items-center">
-                <a href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2"></i>Leeds, West Yorkshire</a>
-                <span class="ph-sep"></span>
-                                <span><span class="ph-dot"></span>Open now &middot; 10:00 am - 06:00 pm</span>
-            </div>
-            <div class="d-flex align-items-center">
-                <a href="sell-your-car.html">Sell your car</a>
-                <span class="ph-sep"></span><a href="finance.html">Finance available</a>                <span class="ph-sep"></span>
-                <a href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2"></i>0113 3181229</a>
-            </div>
-        </div>
-    </div>
-
-    <div class="ph-bar">
-        <div class="container d-flex align-items-center justify-content-between gap-2">
-            <button class="ph-burger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Open menu">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
-            </button>
-
-            <a class="logo py-2" rel="home" href="index.html" aria-label="Central Car Sales home">
-                <img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120">
-            </a>
-
-            <nav class="ph-nav d-none d-lg-flex align-items-center mx-auto" aria-label="Main navigation">
-                <a class="active" href="index.html">Home</a>
-                <a class="" href="stock.html">Cars for Sale</a>
-                                <a class="" href="finance.html">Finance</a>
-                                <a class="" href="sell-your-car.html">Sell Your Car</a>
-                <a class="" href="warranty.html">Warranty</a>
-                <a class="" href="about-us.html">About</a>
-                <a class="" href="reviews.html">Reviews</a>
-                <a class="" href="contact.html">Contact</a>
-            </nav>
-
-            <div class="d-none d-lg-flex align-items-center gap-3">
-                <a class="ph-phone" href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone"></i>0113 3181229</a>
-                <a class="btn btn-secondary btn-sm" href="stock.html">View Stock</a>
-            </div>
-
-            <a class="ph-phone d-lg-none" href="tel:+441133181229" aria-label="Call Central Car Sales"><i class="fa-solid fa-fw fa-phone"></i></a>
-        </div>
-    </div>
-
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-        <div class="offcanvas-header">
-            <h2 class="offcanvas-title h4" id="offcanvasNavbarLabel">Menu</h2>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-        </div>
-        <div class="offcanvas-body">
-            <ul class="navbar-nav mb-4">
-                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
-                <li class="nav-item"><a href="stock.html" class="nav-link">Cars for Sale</a></li>
-                                <li class="nav-item"><a href="finance.html" class="nav-link">Finance</a></li>
-                                <li class="nav-item"><a href="sell-your-car.html" class="nav-link">Sell Your Car</a></li>
-                <li class="nav-item"><a href="warranty.html" class="nav-link">Warranty</a></li>
-                <li class="nav-item"><a href="about-us.html" class="nav-link">About Us</a></li>
-                <li class="nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
-                <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
-                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
-            </ul>
-            <a class="btn btn-secondary w-100 mb-2" href="stock.html">View Stock</a>
-            <a class="btn btn-outline-secondary w-100 mb-4" href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2"></i>0113 3181229</a>
-            <div class="small" style="color:var(--ph-muted)">Penraevon Avenue, Leeds LS7 2AU</div>
-            <div class="small" style="color:var(--ph-muted)">10:00 am - 06:00 pm</div>
+<header id="header" class="header-c mx-auto fixed-top">
+    <div id="nav">
+        <div class="container py-3 d-flex gap-1 justify-content-center justify-content-lg-between align-items-center flex-lg-row">
+            <div class="text-start d-none d-lg-flex header-info flex-grow-1 flex-basis-0">
+                <div id="header-ratings" class="ratings-wrap">
+                    <div class="ratings text-center d-flex gap-4 align-items-center flex-wrap">
+                                                <div class="d-flex align-items-center gap-2 text-white text-start">
+                            <i class="fa-solid fa-location-dot fa-2x text-secondary"></i>
+                            <span><strong class="d-block">Local dealer</strong><small class="opacity-75">Leeds &amp; West Yorkshire</small></span>
+                        </div>
                     </div>
+                </div>
+            </div>
+
+            <div class="text-center logo-wrap">
+                <a class="logo" rel="home" href="index.html" aria-label="To Homepage"><img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120" class="img-fluid"></a>
+            </div>
+
+            <div class="text-end d-none d-lg-flex gap-3 flex-column header-info flex-grow-1 flex-basis-0 fw-bold">
+                <div class="d-flex align-items-center gap-3 justify-content-end">
+                    <a href="tel:01133181229"><i class="fa-solid fa-fw fa-phone text-secondary me-2"></i>0113 3181229</a>
+                    <div class="vr"></div>
+                    <a href="https://wa.me/+447704470050" target="_blank" rel="noopener"><i class="fa-brands fa-fw fa-whatsapp text-secondary me-2"></i>WhatsApp</a>
+                </div>
+                <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope text-secondary me-2"></i>ccsleeds2000@hotmail.com</a>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg p-0">
+            <div class="container-fluid p-0">
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header bg-secondary-d">
+                        <h5 class="offcanvas-title h3" id="offcanvasNavbarLabel">Navigate</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body text-bg-secondary justify-content-lg-center text-start text-lg-center">
+                        <ul class="navbar-nav h-100">
+                            <li class="Home nav-item active"><a href="index.html" class="nav-link">Home</a></li>
+                            <li class="Stock nav-item"><a href="stock.html" class="nav-link">Cars</a></li>
+                            <li class="Finance nav-item"><a href="finance.html" class="nav-link">Finance</a></li>
+                            <li class="Warranty nav-item"><a href="warranty.html" class="nav-link">Warranty</a></li>
+                            <li class="SellYourCar nav-item"><a href="sell-your-car.html" class="nav-link">Sell Your Car</a></li>
+                            <li class="Reviews nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
+                            <li class="FAQ nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                            <li class="AboutUs nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+                            <li class="ContactUs nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                            <li class="d-lg-none nav-item mt-auto"><a href="tel:01133181229" class="nav-link d-flex justify-content-between">Call Us: <strong class="ms-auto">0113 3181229</strong></a></li>
+                            <li class="d-lg-none nav-item text-center">
+                                <div class="nav-link">
+                                    <div class="social" itemscope itemtype="http://schema.org/Organization">
+                                        <meta itemprop="url">
+                                        <a class="btn btn-sm btn-icon fw btn-whatsapp" rel="noopener" target="_blank" href="https://wa.me/+447704470050" title="Message us on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-lg fa-fw fa-whatsapp"></i></a>
+                                        <a itemprop="sameAs" class="btn btn-sm btn-icon fw btn-facebook" rel="me noopener" target="_blank" href="https://www.facebook.com/CentralCarSalesLeeds" title="Visit us on Facebook" aria-label="Facebook"><i class="fa-brands fa-lg fa-fw fa-square-facebook"></i></a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div id="details-bar-mobile" class="py-2 border-top text-bg-secondary d-lg-none">
+        <div class="container-fluid">
+            <div class="d-flex gap-3 align-items-center">
+                <a href="tel:01133181229" class="fw-bold"><i class="fa-solid fa-fw fa-sm fa-phone text-white me-2"></i>0113 3181229</a>
+                <a href="https://wa.me/+447704470050" target="_blank" rel="noopener" class="fw-bold d-none d-sm-inline"><i class="fa-brands fa-fw fa-sm fa-whatsapp text-white me-2"></i>WhatsApp</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener" class="d-none d-md-inline fw-bold"><i class="fa-solid fa-fw fa-sm fa-location-dot text-white me-2"></i>2 Penraevon Avenue, Leeds LS7 2AU</a>
+                <div class="ms-auto">
+                    <div class="toggle-menu d-flex d-lg-none gap-1 align-items-center">
+                        <a class="btn btn-black btn-icon" role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" aria-expanded="false" aria-label="Search our stock"><i class="fa-solid fa-search" aria-hidden="true"></i></a>
+                        <a class="btn btn-secondary-d btn-icon menu-toggle" role="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false" aria-label="Open menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </header>
-
-
 
 
 <!-- Search Offcanvas -->
@@ -245,210 +250,164 @@
 <main id="page-main">
 
 <!-- Hero -->
-<section class="ph-hero">
-    <div id="hero" class="ph-hero-bg" style="background-image:url('assets/img/hero/webp/hero-2-1920.webp')"></div>
-    <div class="ph-hero-inner">
-        <div class="container">
-            <div class="ph-hero-copy">
-                <div class="ph-eyebrow">Used cars in Leeds &middot; automatics &amp; 4x4 specialists</div>
-                <h1 class="ph-hero-title">Quality used cars,<br><em>honestly priced.</em></h1>
-                <p class="ph-hero-sub">Every car HPI checked, fully prepared and covered by 6 months' warranty, 6 months' breakdown cover and the AA Dealer Promise. 76 cars in stock today, from £4,995.</p>
-                <div class="ph-hero-actions">
-                    <a class="btn btn-secondary" href="stock.html">Browse the stock</a>
-                    <a class="btn btn-outline-light" href="sell-your-car.html">Sell your car</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Overlapping search card -->
-<div class="ph-searchwrap">
-    <div class="container">
-        <div class="row justify-content-end">
-            <div class="col-12 col-lg-9 col-xl-8">
-                <div id="quickSearch" class="ph-searchcard">
-                    <div class="d-flex flex-wrap justify-content-between align-items-end gap-2">
-                        <div>
-                            <div class="ph-searchcard-title">Find your next car</div>
-                            <div class="ph-searchcard-note">Search 76 cars in stock &middot; £4,995 – £19,995</div>
+<section id="hero-wrap" class="hero-3 bg-primary-l bg-gradient position-relative overflow-hidden">
+        <div id="hero" class="background img-1 cover-50 d-lg-block w-100 h-100 position-absolute p-0" style="background-image:url('assets/hero0.jpg')" data-hero-slides='["assets/hero0.jpg"]'></div>
+    <div class="caption text-center">
+        <div class="container z-3">
+            <div id="hero-search" class="h-auto d-flex flex-column flex-md-row-reverse align-items-center justify-content-center gap-5 gap-lg-4 py-0 py-lg-5 px-3">
+                <div class="hero-caption text-white text-center text-md-start z-2 ps-md-4 ps-lg-5 col-12 col-md-6 col-lg-8">
+                    <div>
+                        <h1 class="mb-2 text-balance text-white">Quality Used Cars For Sale in Leeds from Central Car Sales</h1>
+                        <p class="fs-5 text-balance opacity-75">An independent used car dealer in Leeds, offering affordable, reliable cars, car finance and friendly, no-pressure service.</p>
+                        <div class="mt-3">
+                            <a class="btn btn-secondary" href="stock.html">Browse Our Cars</a>
+                            <a class="btn btn-primary" href="finance.html">Explore Finance</a>
                         </div>
-                        <a class="small" href="stock.html" style="color:var(--ph-muted)">Advanced search</a>
                     </div>
-                    <form class="search-form row g-3 mt-1" method="get" action="contact.html">
-                        <div class="col-12 col-md-3">
-                            <label class="form-label" for="qs-make">Make</label>
-                            <select id="qs-make" class="form-select" name="make">
-                                <option value="">Any make</option>
-                                                                <option value="Audi">Audi</option>
-                                                                <option value="BMW">BMW</option>
-                                                                <option value="Citroen">Citroen</option>
-                                                                <option value="DS AUTOMOBILES">DS AUTOMOBILES</option>
-                                                                <option value="Ford">Ford</option>
-                                                                <option value="Honda">Honda</option>
-                                                                <option value="Hyundai">Hyundai</option>
-                                                                <option value="Infiniti">Infiniti</option>
-                                                                <option value="Jaguar">Jaguar</option>
-                                                                <option value="Kia">Kia</option>
-                                                                <option value="Land Rover">Land Rover</option>
-                                                                <option value="MG">MG</option>
-                                                                <option value="Mazda">Mazda</option>
-                                                                <option value="Mercedes">Mercedes-Benz</option>
-                                                                <option value="Nissan">Nissan</option>
-                                                                <option value="Peugeot">Peugeot</option>
-                                                                <option value="Renault">Renault</option>
-                                                                <option value="SEAT">SEAT</option>
-                                                                <option value="Ssangyong">Ssangyong</option>
-                                                                <option value="Toyota">Toyota</option>
-                                                                <option value="Vauxhall">Vauxhall</option>
-                                                                <option value="Volkswagen">Volkswagen</option>
-                                                            </select>
-                        </div>
-                        <div class="col-12 col-md-3">
-                            <label class="form-label" for="qs-model">Model</label>
-                            <select id="qs-model" class="form-select" name="model">
-                                <option value="">Any model</option>
-                                                                <option value="1 Series">1 Series</option>
-                                                                <option value="208">208</option>
-                                                                <option value="308">308</option>
-                                                                <option value="2008">2008</option>
-                                                                <option value="3 Series">3 Series</option>
-                                                                <option value="3008">3008</option>
-                                                                <option value="A Class">A Class</option>
-                                                                <option value="A1">A1</option>
-                                                                <option value="A3">A3</option>
-                                                                <option value="Astra">Astra</option>
-                                                                <option value="Aygo">Aygo</option>
-                                                                <option value="C3">C3</option>
-                                                                <option value="CR-V">CR-V</option>
-                                                                <option value="CX-5">CX-5</option>
-                                                                <option value="Captur">Captur</option>
-                                                                <option value="Clio">Clio</option>
-                                                                <option value="Corsa">Corsa</option>
-                                                                <option value="Crossland">Crossland</option>
-                                                                <option value="DISCOVERY SPORT">DISCOVERY SPORT</option>
-                                                                <option value="DS 3 CROSSBACK">DS 3 CROSSBACK</option>
-                                                                <option value="Discovery">Discovery</option>
-                                                                <option value="E-Pace">E-Pace</option>
-                                                                <option value="F-Pace">F-Pace</option>
-                                                                <option value="Fiesta">Fiesta</option>
-                                                                <option value="Grandland X">Grandland X</option>
-                                                                <option value="Ibiza">Ibiza</option>
-                                                                <option value="Juke">Juke</option>
-                                                                <option value="Kadjar">Kadjar</option>
-                                                                <option value="Korando">Korando</option>
-                                                                <option value="Kuga">Kuga</option>
-                                                                <option value="MAZDA3">MAZDA3</option>
-                                                                <option value="MAZDA6">MAZDA6</option>
-                                                                <option value="MG ZS">MG ZS</option>
-                                                                <option value="Micra">Micra</option>
-                                                                <option value="Mokka X">Mokka X</option>
-                                                                <option value="Note">Note</option>
-                                                                <option value="Q3">Q3</option>
-                                                                <option value="Q50">Q50</option>
-                                                                <option value="Qashqai">Qashqai</option>
-                                                                <option value="RANGE ROVER SPORT">RANGE ROVER SPORT</option>
-                                                                <option value="Range Rover Evoque">Range Rover Evoque</option>
-                                                                <option value="Range Rover Velar">Range Rover Velar</option>
-                                                                <option value="Serena">Serena</option>
-                                                                <option value="Sportage">Sportage</option>
-                                                                <option value="Tiguan">Tiguan</option>
-                                                                <option value="X3">X3</option>
-                                                                <option value="X5">X5</option>
-                                                                <option value="XE">XE</option>
-                                                                <option value="i20">i20</option>
-                                                            </select>
-                        </div>
-                        <div class="col-6 col-md-2">
-                            <label class="form-label" for="qs-min">Min price</label>
-                            <select id="qs-min" class="form-select" name="min_price">
-                                <option value="">From</option>
-                                                                <option value="4000">£4,000</option>
-                                                                <option value="5000">£5,000</option>
-                                                                <option value="6000">£6,000</option>
-                                                                <option value="7000">£7,000</option>
-                                                                <option value="8000">£8,000</option>
-                                                                <option value="9000">£9,000</option>
-                                                                <option value="10000">£10,000</option>
-                                                                <option value="12000">£12,000</option>
-                                                                <option value="14000">£14,000</option>
-                                                                <option value="16000">£16,000</option>
-                                                                <option value="18000">£18,000</option>
-                                                                <option value="20000">£20,000</option>
-                                                            </select>
-                        </div>
-                        <div class="col-6 col-md-2">
-                            <label class="form-label" for="qs-max">Max price</label>
-                            <select id="qs-max" class="form-select" name="max_price">
-                                <option value="">Up to</option>
-                                                                <option value="4000">£4,000</option>
-                                                                <option value="5000">£5,000</option>
-                                                                <option value="6000">£6,000</option>
-                                                                <option value="7000">£7,000</option>
-                                                                <option value="8000">£8,000</option>
-                                                                <option value="9000">£9,000</option>
-                                                                <option value="10000">£10,000</option>
-                                                                <option value="12000">£12,000</option>
-                                                                <option value="14000">£14,000</option>
-                                                                <option value="16000">£16,000</option>
-                                                                <option value="18000">£18,000</option>
-                                                                <option value="20000">£20,000</option>
-                                                            </select>
-                        </div>
-                        <div class="col-12 col-md-2 d-flex align-items-end">
-                            <button type="submit" class="btn btn-primary w-100">Search</button>
-                        </div>
-                    </form>
                 </div>
-            </div>
-        </div>
-    </div>
-</div>
 
-<!-- Trust strip: only claims the dealer has confirmed -->
-<section class="ph-trust">
-    <div class="container-fluid px-0">
-        <div class="ph-trust-grid">
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-shield-halved"></i>
-                <div>
-                    <div class="t">6 months&rsquo; warranty</div>
-                    <div class="s">Nationwide cover from Clear Cover Warranties</div>
-                </div>
-            </div>
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-truck-pickup"></i>
-                <div>
-                    <div class="t">6 months&rsquo; breakdown cover</div>
-                    <div class="s">Recovery and repair handled, not left at the roadside</div>
-                </div>
-            </div>
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-award"></i>
-                <div>
-                    <div class="t">AA Dealer Promise</div>
-                    <div class="s">Every car sold under the AA&rsquo;s code of practice</div>
-                </div>
-            </div>
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-certificate"></i>
-                <div>
-                    <div class="t">SAF Approved</div>
-                    <div class="s">Finance explained by accredited staff</div>
-                </div>
-            </div>
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-magnifying-glass-chart"></i>
-                <div>
-                    <div class="t">HPI checked</div>
-                    <div class="s">History and finance checked before every sale</div>
-                </div>
-            </div>
-            <div class="ph-trust-item">
-                <i class="fa-solid fa-right-left"></i>
-                <div>
-                    <div class="t">Part exchange</div>
-                    <div class="s">A firm figure against your current car</div>
+                <div id="quickSearch" class="col-12 col-md-5 col-lg-4 col-xxl-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="h5 mb-4">Get started, find your next vehicle today!</div>
+                            <form class="search-form row g-3" method="get" action="contact.html">
+                                <div class="col-6">
+                                    <div class="form-group">
+                                        <div class="position-relative">
+                                            <select class="form-select option-dropdown" name="make">
+                                                <option value="">Select Make</option>
+                                                                                                <option value="Audi">Audi</option>
+                                                                                                <option value="BMW">BMW</option>
+                                                                                                <option value="Citroen">Citroen</option>
+                                                                                                <option value="DS AUTOMOBILES">DS AUTOMOBILES</option>
+                                                                                                <option value="Ford">Ford</option>
+                                                                                                <option value="Honda">Honda</option>
+                                                                                                <option value="Hyundai">Hyundai</option>
+                                                                                                <option value="Infiniti">Infiniti</option>
+                                                                                                <option value="Jaguar">Jaguar</option>
+                                                                                                <option value="Kia">Kia</option>
+                                                                                                <option value="Land Rover">Land Rover</option>
+                                                                                                <option value="MG">MG</option>
+                                                                                                <option value="Mazda">Mazda</option>
+                                                                                                <option value="Mercedes">Mercedes</option>
+                                                                                                <option value="Nissan">Nissan</option>
+                                                                                                <option value="Peugeot">Peugeot</option>
+                                                                                                <option value="Renault">Renault</option>
+                                                                                                <option value="SEAT">SEAT</option>
+                                                                                                <option value="Ssangyong">Ssangyong</option>
+                                                                                                <option value="Toyota">Toyota</option>
+                                                                                                <option value="Vauxhall">Vauxhall</option>
+                                                                                                <option value="Volkswagen">Volkswagen</option>
+                                                                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="form-group">
+                                        <div class="position-relative">
+                                            <select class="form-select option-dropdown" name="model">
+                                                <option value="">Select Model</option>
+                                                                                                <option value="1 Series">1 Series</option>
+                                                                                                <option value="208">208</option>
+                                                                                                <option value="308">308</option>
+                                                                                                <option value="2008">2008</option>
+                                                                                                <option value="3 Series">3 Series</option>
+                                                                                                <option value="3008">3008</option>
+                                                                                                <option value="A Class">A Class</option>
+                                                                                                <option value="A1">A1</option>
+                                                                                                <option value="A3">A3</option>
+                                                                                                <option value="Astra">Astra</option>
+                                                                                                <option value="Aygo">Aygo</option>
+                                                                                                <option value="C3">C3</option>
+                                                                                                <option value="CR-V">CR-V</option>
+                                                                                                <option value="CX-5">CX-5</option>
+                                                                                                <option value="Captur">Captur</option>
+                                                                                                <option value="Clio">Clio</option>
+                                                                                                <option value="Corsa">Corsa</option>
+                                                                                                <option value="Crossland">Crossland</option>
+                                                                                                <option value="DISCOVERY SPORT">DISCOVERY SPORT</option>
+                                                                                                <option value="DS 3 CROSSBACK">DS 3 CROSSBACK</option>
+                                                                                                <option value="Discovery">Discovery</option>
+                                                                                                <option value="E-Pace">E-Pace</option>
+                                                                                                <option value="F-Pace">F-Pace</option>
+                                                                                                <option value="Fiesta">Fiesta</option>
+                                                                                                <option value="Grandland X">Grandland X</option>
+                                                                                                <option value="Ibiza">Ibiza</option>
+                                                                                                <option value="Juke">Juke</option>
+                                                                                                <option value="Kadjar">Kadjar</option>
+                                                                                                <option value="Korando">Korando</option>
+                                                                                                <option value="Kuga">Kuga</option>
+                                                                                                <option value="MAZDA3">MAZDA3</option>
+                                                                                                <option value="MAZDA6">MAZDA6</option>
+                                                                                                <option value="MG ZS">MG ZS</option>
+                                                                                                <option value="Micra">Micra</option>
+                                                                                                <option value="Mokka X">Mokka X</option>
+                                                                                                <option value="Note">Note</option>
+                                                                                                <option value="Q3">Q3</option>
+                                                                                                <option value="Q50">Q50</option>
+                                                                                                <option value="Qashqai">Qashqai</option>
+                                                                                                <option value="RANGE ROVER SPORT">RANGE ROVER SPORT</option>
+                                                                                                <option value="Range Rover Evoque">Range Rover Evoque</option>
+                                                                                                <option value="Range Rover Velar">Range Rover Velar</option>
+                                                                                                <option value="Serena">Serena</option>
+                                                                                                <option value="Sportage">Sportage</option>
+                                                                                                <option value="Tiguan">Tiguan</option>
+                                                                                                <option value="X3">X3</option>
+                                                                                                <option value="X5">X5</option>
+                                                                                                <option value="XE">XE</option>
+                                                                                                <option value="i20">i20</option>
+                                                                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="row g-3">
+                                        <div class="form-group col-6">
+                                            <div class="position-relative">
+                                                <select class="form-select option-dropdown" name="min_price">
+                                                    <option value="">From £</option>
+                                                                                                        <option value="4000">£4,000</option>
+                                                                                                        <option value="5000">£5,000</option>
+                                                                                                        <option value="6000">£6,000</option>
+                                                                                                        <option value="7000">£7,000</option>
+                                                                                                        <option value="8000">£8,000</option>
+                                                                                                        <option value="9000">£9,000</option>
+                                                                                                        <option value="10000">£10,000</option>
+                                                                                                        <option value="12000">£12,000</option>
+                                                                                                        <option value="14000">£14,000</option>
+                                                                                                        <option value="16000">£16,000</option>
+                                                                                                        <option value="18000">£18,000</option>
+                                                                                                        <option value="20000">£20,000</option>
+                                                                                                    </select>
+                                            </div>
+                                        </div>
+                                        <div class="form-group col-6">
+                                            <div class="position-relative">
+                                                <select class="form-select option-dropdown" name="max_price">
+                                                    <option value="">Up to £</option>
+                                                                                                        <option value="4000">£4,000</option>
+                                                                                                        <option value="5000">£5,000</option>
+                                                                                                        <option value="6000">£6,000</option>
+                                                                                                        <option value="7000">£7,000</option>
+                                                                                                        <option value="8000">£8,000</option>
+                                                                                                        <option value="9000">£9,000</option>
+                                                                                                        <option value="10000">£10,000</option>
+                                                                                                        <option value="12000">£12,000</option>
+                                                                                                        <option value="14000">£14,000</option>
+                                                                                                        <option value="16000">£16,000</option>
+                                                                                                        <option value="18000">£18,000</option>
+                                                                                                        <option value="20000">£20,000</option>
+                                                                                                    </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-secondary w-100">Search <div class="total-count d-inline-block">76</div> Vehicles</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -456,252 +415,297 @@
 </section>
 
 <!-- Welcome -->
-<section id="main" class="ph-sec ph-sec--paper">
+<section id="main" class="py-4 py-lg-5">
     <div class="container">
-        <div class="row g-5 align-items-center">
+        <h2 class="fs-1 mb-2">Welcome to Central Car Sales</h2>
+        <div class="divider sm border-bottom border-secondary my-3 opacity-50"></div>
+        <div class="row g-4 justify-content-between">
+            <div class="col-md-8 col-lg-7">
+                <p class="lead">Central Car Sales is an independent used car dealer in Leeds. Every car we sell is inspected and prepared before it goes on the forecourt, and we are happy to talk you through its history and condition before you buy.</p>
+                <p>Whether you are looking for a first car, a practical family vehicle or an affordable daily driver, our ever-changing stock of 76 hand-picked used cars means there is always something new to see. Buying a car should be straightforward, transparent and stress-free.</p>
+                <div class="d-flex flex-wrap gap-3 mt-3">
+                                        <span class="badge text-bg-primary p-3"><i class="fa-solid fa-percent text-secondary me-2"></i>Finance available</span>
+                                        <span class="badge text-bg-primary p-3"><i class="fa-solid fa-shield-halved text-secondary me-2"></i>6-month nationwide warranty</span>
+                                                            <span class="badge text-bg-primary p-3"><i class="fa-solid fa-truck-medical text-secondary me-2"></i>6-month breakdown cover</span>
+                                                            <span class="badge text-bg-primary p-3"><i class="fa-solid fa-award text-secondary me-2"></i>AA Dealer Promise</span>
+                                    </div>
+            </div>
+            <div class="col-md-4 col-lg-5 col-xl-4">
+                <div id="aside" class="sticky-lg-top vstack gap-3"><div class="card text-bg-primary"><div class="card-body"><div class="h5 mb-2">Contact Details</div><div class="vstack gap-2"><a href="https://www.google.com/maps/search/?api=1&query=2+Penraevon+Avenue%2C+Leeds+LS7+2AU" class="d-inline-flex contact-address" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot flex-shrink-0 me-2 mt-1 text-secondary"></i><span>2 Penraevon Avenue, Leeds LS7 2AU</span></a><a href="tel:01133181229"><i class="fa-solid fa-fw fa-phone text-secondary me-2"></i>0113 3181229</a><a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope text-secondary me-2"></i>ccsleeds2000@hotmail.com</a></div><div class="divider border-bottom border-white border-opacity-10 my-3"></div><div class="h5 mb-2">Social Media</div><span class="social"><a href="https://www.facebook.com/CentralCarSalesLeeds" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></span></div></div><div class="card text-bg-primary-l"><div class="card-body"><div class="opening-hours"><div class="department-hours mb-2"><div class="is-open-container"><div class="is-open p-1 fw-bold px-3 rounded text-uppercase rounded-bottom-0 d-inline-block bg-opacity-100 text-bg-secondary">We are Open</div></div><div class="vstack gap-3 my-3 small"><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Monday - Friday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Saturday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Sunday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div></div><p class="small opacity-75 mb-0">Viewing by appointment only.</p></div></div></div></div></div>            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Latest Arrivals -->
+<section id="stock" class="py-4 py-lg-5 text-bg-card-d text-center">
+    <div class="container">
+        <div class="d-flex align-items-center flex-column flex-md-row justify-content-between mb-4 gap-1 gap-md-3">
+            <div class="h2 mb-0 text-secondary">Our Latest Arrivals</div>
+            <a title="View all our stock" class="link-underline-secondary link-offset-3" href="stock.html">View all 76 in stock</a>
+        </div>
+    </div>
+    <div class="container pe-mobile-0">
+        <div id="stock-scroller" class="swiper pe-3 pe-md-0 text-center scroller-a">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-wrapper">
+                                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="peugeot" data-model="2008" data-price="8430" data-mileage="54572" data-year="2018" data-fuel="petrol" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">71 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Peugeot 2008 in Leeds, West Yorkshire" title="Used Peugeot 2008 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7839784.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">R/CAM + LEATHERS + ALLOYS</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Peugeot 2008</span><small class="fs-6 opacity-75 text-truncate">1.2 PureTech GT Line EAT Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>8,430</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">54,572mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Peugeot+2008+1.2+PureTech+GT+Line+EAT+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="jaguar" data-model="f-pace" data-price="11730" data-mileage="58853" data-year="2018" data-fuel="diesel" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">79 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Jaguar F-Pace in Leeds, West Yorkshire" title="Used Jaguar F-Pace in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7800076.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Jaguar F-Pace</span><small class="fs-6 opacity-75 text-truncate">2.0 D180 Prestige Auto AWD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>11,730</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">58,853mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Jaguar+F-Pace+2.0+D180+Prestige+Auto+AWD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="bmw" data-model="x5" data-price="16930" data-mileage="110291" data-year="2017" data-fuel="diesel" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">86 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used BMW X5 in Leeds, West Yorkshire" title="Used BMW X5 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7799164.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">F.S.H.6Mwarranty +12M MOT+2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">BMW X5</span><small class="fs-6 opacity-75 text-truncate">3.0 40d M Sport Auto xDrive Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>16,930</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">110,291mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">3L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+BMW+X5+3.0+40d+M+Sport+Auto+xDrive+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="mazda" data-model="mazda6" data-price="5995" data-mileage="119548" data-year="2019" data-fuel="diesel" data-body="saloon"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">87 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Mazda MAZDA6 in Leeds, West Yorkshire" title="Used Mazda MAZDA6 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7778076.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">F.S.H.6Mwarranty +12M MOT+2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Mazda MAZDA6</span><small class="fs-6 opacity-75 text-truncate">2.2 SKYACTIV-D Sport Nav+ Euro 6 (ss) 4dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>5,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2019 (19 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">119,548mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Manual</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Saloon</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">4 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2019+Mazda+MAZDA6+2.2+SKYACTIV-D+Sport+Nav%2B+Euro+6+%28ss%29+4dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="ds automobiles" data-model="ds 3 crossback" data-price="8495" data-mileage="91840" data-year="2019" data-fuel="petrol" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">38 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used DS AUTOMOBILES DS 3 CROSSBACK in Leeds, West Yorkshire" title="Used DS AUTOMOBILES DS 3 CROSSBACK in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7719326.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">Recant oil service</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">DS AUTOMOBILES DS 3 CROSSBACK</span><small class="fs-6 opacity-75 text-truncate">1.2 PureTech Prestige Crossback EAT8 Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>8,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2019 (19 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">91,840mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2019+DS+AUTOMOBILES+DS+3+CROSSBACK+1.2+PureTech+Prestige+Crossback+EAT8+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="renault" data-model="clio" data-price="7495" data-mileage="64185" data-year="2015" data-fuel="petrol" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">41 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Renault Clio in Leeds, West Yorkshire" title="Used Renault Clio in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692597.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">ALLOYS + PARK SENSORS + BLUETOOTH</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Renault Clio</span><small class="fs-6 opacity-75 text-truncate">1.6 TCe Renaultsport Lux EDC Euro 5 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>7,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2015 (15 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">64,185mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2015+Renault+Clio+1.6+TCe+Renaultsport+Lux+EDC+Euro+5+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="renault" data-model="clio" data-price="4995" data-mileage="109358" data-year="2016" data-fuel="diesel" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">42 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Renault Clio in Leeds, West Yorkshire" title="Used Renault Clio in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692555.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">New oil service</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Renault Clio</span><small class="fs-6 opacity-75 text-truncate">1.5 dCi Dynamique S Nav Auto Euro 6 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>4,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2016 (16 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">109,358mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2016+Renault+Clio+1.5+dCi+Dynamique+S+Nav+Auto+Euro+6+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                            <div class="swiper-slide h-auto d-flex flex-column" data-make="peugeot" data-model="308" data-price="5995" data-mileage="88811" data-year="2016" data-fuel="diesel" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">35 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Peugeot 308 in Leeds, West Yorkshire" title="Used Peugeot 308 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692516.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">2 keys full service history</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Peugeot 308</span><small class="fs-6 opacity-75 text-truncate">2.0 BlueHDi GT EAT Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>5,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2016 (16 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">88,811mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2016+Peugeot+308+2.0+BlueHDi+GT+EAT+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                                                </div>
+        </div>
+    </div>
+</section>
+
+<!-- Used Cars for Every Driver -->
+<section class="py-4 py-lg-5 text-bg-primary-l">
+    <div class="container">
+        <h2 class="fs-1 mb-2 text-white">Used Cars for Every Driver in Leeds</h2>
+        <div class="divider sm border-bottom border-secondary my-3 opacity-50"></div>
+        <p class="lead text-white-50">We know no two drivers are the same, so we stock a wide range of used cars to suit every lifestyle and budget:</p>
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="card text-bg-card h-100">
+                    <div class="card-body">
+                        <div class="h4 mb-2"><i class="fa-solid fa-car-side text-secondary me-2"></i>First Cars</div>
+                        <p class="mb-0 opacity-75">Affordable, reliable small cars that are ideal for new drivers and low running costs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-bg-card h-100">
+                    <div class="card-body">
+                        <div class="h4 mb-2"><i class="fa-solid fa-van-shuttle text-secondary me-2"></i>Family Vehicles</div>
+                        <p class="mb-0 opacity-75">Spacious hatchbacks, estates and SUVs for school runs, holidays and everyday family life.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-bg-card h-100">
+                    <div class="card-body">
+                        <div class="h4 mb-2"><i class="fa-solid fa-road text-secondary me-2"></i>Daily Drivers</div>
+                        <p class="mb-0 opacity-75">Economical, dependable cars built for the daily commute and longer journeys.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="lead text-white-50">Cars from <strong class="text-white">£4,995 to £19,995</strong — whatever your budget, we have options to match.</p>
+        <a class="btn btn-secondary" href="stock.html">View Current Stock</a>
+    </div>
+</section>
+
+<!-- Flexible Car Finance -->
+<section class="py-4 py-lg-5">
+    <div class="container">
+        <div class="row g-4 align-items-center">
             <div class="col-lg-6">
-                <div class="ph-welcome-media">
-                    <img src="assets/img/editorial/coupe.webp" width="1200" height="900" alt="A sports car prepared and ready for collection at Central Car Sales" loading="lazy">
-                </div>
-            </div>
-            <div class="col-lg-6 ph-welcome-copy">
-                <div class="ph-eyebrow">Welcome to Central Car Sales</div>
-                <h2 class="mb-3">Buying a car should feel like a good day out</h2>
-                <p>We are an independent used car dealer in Leeds, and we only retail cars we would be happy to put our own family in.</p>
-                <p>Every car is hand-picked, HPI checked, inspected and prepared before it reaches the forecourt. We describe stock honestly, photograph it properly and tell you what we know about it — including the bits other dealers leave out.</p>
-                <p class="mb-0">No pressure, no gimmicks and no disappearing after the sale. Come and see the car, take it for a drive, ask the awkward questions.</p>
-                <div class="ph-stats">
-                    <div class="ph-stat">
-                        <div class="n">76</div>
-                        <div class="l">Cars in stock</div>
-                    </div>
-                    <div class="ph-stat">
-                        <div class="n">£5.0k</div>
-                        <div class="l">Starting from</div>
-                    </div>
-                    <div class="ph-stat">
-                        <div class="n">£20.0k</div>
-                        <div class="l">Up to</div>
-                    </div>
-                </div>
-                <div class="ph-signature">&mdash; the team at Central Car Sales</div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Featured stock -->
-<section id="stock" class="ph-sec ph-sec--white">
-    <div class="container">
-        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
-            <div class="ph-sec-head mb-0">
-                <div class="ph-eyebrow">Latest arrivals</div>
-                <h2 class="mb-2">Recently added to the showroom</h2>
-                <p>Fresh in and ready to view. Every car carries its full photo set, spec and history.</p>
-            </div>
-            <a class="btn btn-outline-secondary btn-sm" href="stock.html">View all 76 cars</a>
-        </div>
-                <div class="row g-4">
-                            <div class="col-12 col-sm-6 col-lg-3" data-make="peugeot" data-model="2008" data-price="8430" data-mileage="54572" data-year="2018" data-fuel="petrol" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">71 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Peugeot 2008 in Leeds, West Yorkshire" title="Used Peugeot 2008 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7839784.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">R/CAM + LEATHERS + ALLOYS</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Peugeot 2008</span><small class="fs-6 opacity-75 text-truncate">1.2 PureTech GT Line EAT Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>8,430</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">54,572mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Peugeot+2008+1.2+PureTech+GT+Line+EAT+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-peugeot-2008-4123108e16f3453d8a97d29f301e0779.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="jaguar" data-model="f-pace" data-price="11730" data-mileage="58853" data-year="2018" data-fuel="diesel" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">79 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Jaguar F-Pace in Leeds, West Yorkshire" title="Used Jaguar F-Pace in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7800076.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Jaguar F-Pace</span><small class="fs-6 opacity-75 text-truncate">2.0 D180 Prestige Auto AWD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>11,730</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">58,853mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Jaguar+F-Pace+2.0+D180+Prestige+Auto+AWD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-jaguar-f-pace-0fc8fb7d087c4b7abc31f639cd87eda7.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="bmw" data-model="x5" data-price="16930" data-mileage="110291" data-year="2017" data-fuel="diesel" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">86 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used BMW X5 in Leeds, West Yorkshire" title="Used BMW X5 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7799164.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">F.S.H.6Mwarranty +12M MOT+2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">BMW X5</span><small class="fs-6 opacity-75 text-truncate">3.0 40d M Sport Auto xDrive Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>16,930</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">110,291mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">3L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+BMW+X5+3.0+40d+M+Sport+Auto+xDrive+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-bmw-x5-bd2d57891d8541fdb9786afffef787b3.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="mazda" data-model="mazda6" data-price="5995" data-mileage="119548" data-year="2019" data-fuel="diesel" data-transmission="manual" data-body="saloon"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">87 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Mazda Mazda6 in Leeds, West Yorkshire" title="Used Mazda Mazda6 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7778076.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">F.S.H.6Mwarranty +12M MOT+2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Mazda Mazda6</span><small class="fs-6 opacity-75 text-truncate">2.2 SKYACTIV-D Sport Nav+ Euro 6 (ss) 4dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>5,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2019 (19 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">119,548mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Manual</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Saloon</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">4 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2019+Mazda+Mazda6+2.2+SKYACTIV-D+Sport+Nav%2B+Euro+6+%28ss%29+4dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2019-mazda-mazda6-fe0d5e9d6d56498192d63137437197db.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="ds automobiles" data-model="ds 3 crossback" data-price="8495" data-mileage="91840" data-year="2019" data-fuel="petrol" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">38 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used DS AUTOMOBILES Ds 3 Crossback in Leeds, West Yorkshire" title="Used DS AUTOMOBILES Ds 3 Crossback in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7719326.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">Recant oil service</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">DS AUTOMOBILES Ds 3 Crossback</span><small class="fs-6 opacity-75 text-truncate">1.2 PureTech Prestige Crossback EAT8 Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>8,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2019 (19 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">91,840mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2019+DS+AUTOMOBILES+Ds+3+Crossback+1.2+PureTech+Prestige+Crossback+EAT8+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2019-ds-automobiles-ds-3-crossback-e53ad47fd4ab4d77a7a4ae51142e6ce9.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="renault" data-model="clio" data-price="7495" data-mileage="64185" data-year="2015" data-fuel="petrol" data-transmission="automatic" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">41 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Renault Clio in Leeds, West Yorkshire" title="Used Renault Clio in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692597.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">ALLOYS + PARK SENSORS + BLUETOOTH</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Renault Clio</span><small class="fs-6 opacity-75 text-truncate">1.6 TCe Renaultsport Lux EDC Euro 5 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>7,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2015 (15 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">64,185mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2015+Renault+Clio+1.6+TCe+Renaultsport+Lux+EDC+Euro+5+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2015-renault-clio-1eac7bec46d9456a81a94bddf3dec15d.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="renault" data-model="clio" data-price="4995" data-mileage="109358" data-year="2016" data-fuel="diesel" data-transmission="automatic" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">42 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Renault Clio in Leeds, West Yorkshire" title="Used Renault Clio in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692555.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">New oil service</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Renault Clio</span><small class="fs-6 opacity-75 text-truncate">1.5 dCi Dynamique S Nav Auto Euro 6 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>4,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2016 (16 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">109,358mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">1L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2016+Renault+Clio+1.5+dCi+Dynamique+S+Nav+Auto+Euro+6+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2016-renault-clio-33d361ec3cfc48bc97da5613b6c71d99.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-12 col-sm-6 col-lg-3" data-make="peugeot" data-model="308" data-price="5995" data-mileage="88811" data-year="2016" data-fuel="diesel" data-transmission="automatic" data-body="hatchback"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">35 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Peugeot 308 in Leeds, West Yorkshire" title="Used Peugeot 308 in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7692516.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">2 keys full service history</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Peugeot 308</span><small class="fs-6 opacity-75 text-truncate">2.0 BlueHDi GT EAT Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>5,995</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2016 (16 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">88,811mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Hatchback</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2016+Peugeot+308+2.0+BlueHDi+GT+EAT+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2016-peugeot-308-c6d5007f983341e9bf202f5a43d50c1a.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                    </div>
-            </div>
-</section>
-
-<!-- Shop by body type -->
-<section class="ph-sec ph-sec--ink">
-    <div class="container">
-        <div class="row g-4 align-items-end">
-            <div class="col-lg-5">
-                <div class="ph-eyebrow">Start with the shape you need</div>
-                <h2 class="mb-3">Browse by body type</h2>
-                <p class="mb-0">Coupes and convertibles for the weekend, estates for the dogs, SUVs for everything else. Our stock changes weekly.</p>
-            </div>
-            <div class="col-lg-7">
-                <div class="ph-tiles" style="grid-template-columns:repeat(4,1fr)">
-                                        <a class="ph-tile" href="stock.html?bodytype=SUV">
-                        <div class="n">SUV</div>
-                        <div class="c">46 in stock</div>
-                    </a>
-                                        <a class="ph-tile" href="stock.html?bodytype=Hatchback">
-                        <div class="n">Hatchback</div>
-                        <div class="c">23 in stock</div>
-                    </a>
-                                        <a class="ph-tile" href="stock.html?bodytype=Saloon">
-                        <div class="n">Saloon</div>
-                        <div class="c">6 in stock</div>
-                    </a>
-                                        <a class="ph-tile" href="stock.html?bodytype=MPV">
-                        <div class="n">MPV</div>
-                        <div class="c">1 in stock</div>
-                    </a>
-                                        <a class="ph-tile" href="stock.html">
-                        <div class="n">Everything</div>
-                        <div class="c">76 cars in stock</div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- The standard -->
-<section class="ph-sec ph-sec--paper2">
-    <div class="container">
-        <div class="row g-5">
-            <div class="col-lg-4">
-                <div class="ph-eyebrow">The Central Car Sales standard</div>
-                <h2 class="mb-3">What we do to every car before you see it</h2>
-                <p class="mb-0" style="color:var(--ph-muted)">Not a checklist for the website — the actual process. Ask us about any car and we will talk you through what it has had done.</p>
-                                <p class="mt-3 mb-0" style="color:var(--ph-muted)">Every car also leaves with a 6-month warranty, with 12 or 24 months options available.</p>
-                            </div>
-            <div class="col-lg-8">
-                <div class="ph-reasons">
-                    <div class="ph-reason">
-                        <div class="num">01</div>
-                        <div>
-                            <h3>Sourced, not auctions-by-the-lorry</h3>
-                            <p>We buy cars we know the history of — main dealer part exchanges, private cars we have seen, stock we would retail ourselves.</p>
-                        </div>
-                    </div>
-                    <div class="ph-reason">
-                        <div class="num">02</div>
-                        <div>
-                            <h3>HPI checked, every time</h3>
-                            <p>Outstanding finance, theft, write-off and mileage checks before we advertise the car — and we will show you the report.</p>
-                        </div>
-                    </div>
-                    <div class="ph-reason">
-                        <div class="num">03</div>
-                        <div>
-                            <h3>Workshop inspected and prepared</h3>
-                            <p>Multi-point inspection, service where it is due, fresh MOT where needed, then a proper valet and a full photo set.</p>
-                        </div>
-                    </div>
-                    <div class="ph-reason">
-                        <div class="num">04</div>
-                        <div>
-                            <h3>Honest descriptions</h3>
-                            <p>Age-related marks, kerbed alloys and gaps in service history are in the advert. You should not find anything on the day that we did not tell you about.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Sell your car -->
-<section class="ph-cta-band">
-    <div class="bg" style="background-image:url('assets/img/hero/webp/hero-3-1920.webp')"></div>
-    <div class="inner">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-7">
-                    <div class="ph-eyebrow">We buy cars too</div>
-                    <h2 class="mb-3">Selling up? We will make you an offer the same day.</h2>
-                    <p class="mb-4">Send us the registration, mileage and a couple of photographs and we will come back with a firm figure — whether or not you buy from us. Part exchange figures are settled against the car you are buying.</p>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a class="btn btn-secondary" href="sell-your-car.html">Value my car</a>
-                        <a class="btn btn-outline-light" href="tel:+441133181229">Call 0113 3181229</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Finance -->
-<section class="ph-sec ph-sec--white">
-    <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-6">
-                <div class="ph-eyebrow">Ways to pay</div>
-                <h2 class="mb-3">Finance, explained in plain English</h2>
-                <p>We work with a panel of lenders to find a sensible way to spread the cost, whether that is Hire Purchase or PCP. The rate depends on your circumstances and the figures are worked out on the car you are actually interested in. Our finance is arranged through Car Finance 24/7, a credit broker and not a lender.</p>
-                <ul class="fa-ul d-flex flex-column gap-2 mb-4">
-                    <li><span class="fa-li"><i class="fa-solid fa-check" style="color:var(--ph-brass)"></i></span>HP and PCP options</li>
-                    <li><span class="fa-li"><i class="fa-solid fa-check" style="color:var(--ph-brass)"></i></span>Part exchange put towards the deposit</li>
-                    <li><span class="fa-li"><i class="fa-solid fa-check" style="color:var(--ph-brass)"></i></span>A written quotation before you commit to anything</li>
+                <h2 class="fs-1 mb-2">Flexible Car Finance</h2>
+                <div class="divider sm border-bottom border-secondary my-3 opacity-50"></div>
+                <p>Finance is arranged through Car Finance 24/7, a credit broker and not a lender, who work with a panel of lenders to find the right deal for your circumstances &mdash; Hire Purchase or PCP. The rate depends on your circumstances, and our team will explain the options clearly without any pressure.</p>
+                <ul class="fa-ul d-flex flex-wrap flex-column gap-2 mb-4">
+                    <li><span class="fa-li lh-base"><i class="fa-solid fa-check text-secondary"></i></span>Finance available, at a rate quoted to you personally</li>
+                    <li><span class="fa-li lh-base"><i class="fa-solid fa-check text-secondary"></i></span>HP and PCP options to suit a range of budgets</li>
+                    <li><span class="fa-li lh-base"><i class="fa-solid fa-check text-secondary"></i></span>Friendly, no-pressure advice from our team</li>
                 </ul>
-                <a class="btn btn-primary" href="finance.html">See finance options</a>
+                <a class="btn btn-secondary" href="finance.html">Explore Finance Options</a>
             </div>
             <div class="col-lg-6">
-                <div class="vehicle-price p-4 p-lg-5" style="background:var(--ph-paper);border:1px solid var(--ph-line)">
-                    <div class="ph-eyebrow" style="margin-bottom:.6rem">Representative example</div>
-                    <p class="mb-0"><b>Car Finance 24/7 is a credit broker, not a lender.</b> Rates depend on your circumstances and the car you choose, so we quote each customer individually &mdash; ask us for a personalised quotation with no obligation and no effect on your credit score.</p>                </div>
+                <div class="card text-bg-primary">
+                    <div class="card-body">
+                        <div class="h5 mb-3">Finance at a glance</div>
+                        <p class="mb-0"><small>Central Car Sales Leeds Limited is a credit broker, not a lender, and is authorised and regulated by the Financial Conduct Authority (FRN 816529). Finance is arranged through Car Finance 24/7, a credit broker and not a lender. The rate depends on your circumstances and is confirmed in writing before you sign anything. Finance is subject to status and affordability. Applicants must be 18 or over and a UK resident.</small></p>                    </div>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Visit -->
-<section class="ph-sec ph-sec--paper">
+<!-- Every Car Backed by Our Promise -->
+<section class="py-4 py-lg-5 text-bg-card">
     <div class="container">
-        <div class="row g-5">
-            <div class="col-lg-5">
-                <div class="ph-eyebrow">Come and see us</div>
-                <h2 class="mb-3">The showroom</h2>
-                <p style="color:var(--ph-muted)">You are welcome to look around unaccompanied, but we would rather be here to answer questions — a quick call before you set off means the car is out front and ready.</p>
-                <div class="ph-visit-card mt-4">
-                    <div class="h5 mb-3" style="font-family:var(--ph-display)">Contact &amp; opening hours</div>
-                    <div class="d-flex flex-column gap-2 mb-3">
-                        <a href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener" class="text-decoration-none" style="color:var(--ph-text)"><i class="fa-solid fa-fw fa-location-dot me-2" style="color:var(--ph-brass)"></i>Penraevon Avenue, Leeds LS7 2AU</a>
-                        <a href="tel:+441133181229" class="text-decoration-none" style="color:var(--ph-text)"><i class="fa-solid fa-fw fa-phone me-2" style="color:var(--ph-brass)"></i>0113 3181229</a>
-                        <a href="mailto:ccsleeds2000@hotmail.com" class="text-decoration-none" style="color:var(--ph-text)"><i class="fa-solid fa-fw fa-envelope me-2" style="color:var(--ph-brass)"></i>ccsleeds2000@hotmail.com</a>
+        <h2 class="fs-1 mb-2">Every Car Backed by Our Promise</h2>
+        <div class="divider sm border-bottom border-secondary my-3 opacity-50"></div>
+        <p class="lead">We do not just sell cars — we stand behind them. Every vehicle comes with:</p>
+        <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <i class="fa-solid fa-shield-halved fa-2x text-secondary mb-2"></i>
+                        <div class="h5 mb-0">Minimum 6-month warranty</div>
                     </div>
-                    <ul class="ph-hours">
-                                                <li>
-                            <span>Monday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li class="is-today">
-                            <span>Tuesday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li>
-                            <span>Wednesday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li>
-                            <span>Thursday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li>
-                            <span>Friday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li>
-                            <span>Saturday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                                <li>
-                            <span>Sunday</span>
-                            <span>10:00 am – 06:00 pm</span>
-                        </li>
-                                            </ul>
-                    <a class="btn btn-outline-secondary btn-sm mt-4" href="contact.html">Contact &amp; directions</a>
                 </div>
             </div>
-            <div class="col-lg-7">
-                <a class="ph-visit-media" href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener">
-                    <img src="assets/img/editorial/showroom.webp" width="1200" height="800" alt="Inside the Central Car Sales showroom in Leeds" loading="lazy">
-                    <span class="ph-visit-media-tag"><i class="fa-solid fa-location-dot"></i> Open in Google Maps</span>
+                        <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <i class="fa-solid fa-magnifying-glass-chart fa-2x text-secondary mb-2"></i>
+                        <div class="h5 mb-0">HPI checked and inspected</div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+        <p class="mb-0">Every car is HPI checked and given a multi-point inspection before sale, and our team is here if you need us after you drive away.</p>
+    </div>
+</section>
+
+<!-- Why Choose -->
+<section class="py-4 py-lg-5">
+    <div class="container">
+        <h2 class="fs-1 mb-3">Why Choose Central Car Sales?</h2>
+        <div class="divider sm border-bottom border-secondary my-3 opacity-50"></div>
+        <div class="row g-2">
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>Independent and local - you deal with the people who own it</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>Affordable, reliable vehicles with honest service and fair pricing</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>Finance available, at a rate quoted to you personally</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>76 quality used cars in stock</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>Cars from £4,995 to £19,995</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>First cars, family vehicles and affordable daily drivers</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>HPI checked and multi-point inspected</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>Part exchange and outright car buying</span>
+                </div>
+            </div>
+                        <div class="col-md-4">
+                <div class="d-flex align-items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-secondary mt-1 flex-shrink-0"></i>
+                    <span>6-month warranty included, with longer options available</span>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Find Your Next Car -->
+<section class="py-4 py-lg-5 text-bg-primary text-center">
+    <div class="container-sm">
+        <h2 class="fs-1 mb-3 text-white">Find Your Next Car Today</h2>
+        <p class="lead text-white-50 mb-4">From affordable first cars to dependable family vehicles, Central Car Sales helps Leeds drivers find the right car at the right price. Browse our latest stock online or visit us in person — our team is ready to help you drive away with confidence.</p>
+        <div class="d-grid d-sm-flex gap-2 justify-content-center align-items-center">
+            <a class="btn btn-outline-light" href="finance.html">Explore Finance</a>
+            <a class="btn btn-secondary" href="stock.html">Browse Cars</a>
+            <a class="btn btn-outline-light" href="contact.html">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Popular Makes -->
+<section id="popular-makes" class="py-4 py-lg-5 text-bg-card text-center border-top">
+    <div class="container">
+        <div class="h2 mb-2">Popular Makes</div>
+        <p class="opacity-75 mb-4">Browse the manufacturers most often available at our Leeds showroom.</p>
+                <div class="row row-cols-2 row-cols-md-4 g-3">
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Land+Rover">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Land Rover</div>
+                        <div class="small opacity-75">11 in stock</div>
+                    </div>
                 </a>
             </div>
-        </div>
-    </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Nissan">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Nissan</div>
+                        <div class="small opacity-75">8 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Vauxhall">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Vauxhall</div>
+                        <div class="small opacity-75">8 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Peugeot">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Peugeot</div>
+                        <div class="small opacity-75">7 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Renault">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Renault</div>
+                        <div class="small opacity-75">5 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Audi">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Audi</div>
+                        <div class="small opacity-75">4 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=BMW">
+                    <div class="card-body">
+                        <div class="h5 mb-1">BMW</div>
+                        <div class="small opacity-75">4 in stock</div>
+                    </div>
+                </a>
+            </div>
+                        <div class="col">
+                <a class="card text-bg-primary h-100 text-decoration-none" href="stock.html?make=Ford">
+                    <div class="card-body">
+                        <div class="h5 mb-1">Ford</div>
+                        <div class="small opacity-75">4 in stock</div>
+                    </div>
+                </a>
+            </div>
+                    </div>
+            </div>
 </section>
 
-<!-- FAQ -->
-<section id="home-faqs" class="ph-sec ph-sec--white">
+
+<!-- Homepage FAQ -->
+<section id="home-faqs" class="py-4 py-lg-5 text-bg-card">
     <div class="container">
-        <div class="row g-5">
-            <div class="col-lg-4">
-                <div class="ph-eyebrow">Before you ask</div>
-                <h2 class="mb-3">Used car buying questions</h2>
-                <p class="mb-0" style="color:var(--ph-muted)">If your question is not here, ring us or send a message — you will get a straight answer, not a sales pitch.</p>
-                <a class="btn btn-outline-secondary btn-sm mt-4" href="faq.html">All FAQs</a>
-            </div>
+        <div class="row justify-content-center">
             <div class="col-lg-8">
+                <div class="text-center mb-4">
+                    <h2 class="fs-3 mb-2">Used Car Buying FAQs</h2>
+                    <p class="opacity-75 mb-0">Everything you need to know about buying, financing and owning your next car.</p>
+                </div>
                 <div class="accordion" id="faq-accordion">
                                         <div class="accordion-item">
                         <h3 class="accordion-header" id="faq-head-0">
@@ -716,7 +720,7 @@
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-body-1" aria-expanded="false" aria-controls="faq-body-1">Can I get finance on a used car from Central Car Sales?</button>
                         </h3>
                         <div id="faq-body-1" class="accordion-collapse collapse " aria-labelledby="faq-head-1" data-bs-parent="#faq-accordion">
-                            <div class="accordion-body">Yes. We arrange finance through Car Finance 24/7, a credit broker and not a lender, who work with a panel of lenders. The rate depends on your circumstances. Call us for a quick, no-obligation quote &mdash; it will not affect your credit score.</div>
+                            <div class="accordion-body">Yes. We arrange finance through Car Finance 24/7, a credit broker and not a lender, who work with a panel of lenders. <a href="finance.html">Car finance</a> is available and the rate depends on your circumstances, so call us for a quick, no-obligation quote.</div>
                         </div>
                     </div>
                                         <div class="accordion-item">
@@ -724,7 +728,7 @@
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-body-2" aria-expanded="false" aria-controls="faq-body-2">Does every car come with a warranty?</button>
                         </h3>
                         <div id="faq-body-2" class="accordion-collapse collapse " aria-labelledby="faq-head-2" data-bs-parent="#faq-accordion">
-                            <div class="accordion-body">Every vehicle comes with a minimum 6-month warranty, with 12 or 24 months available. Find out more on our <a href="warranty.html">warranty</a> page.</div>
+                            <div class="accordion-body">Every vehicle comes with a minimum 6-month warranty. Find out more on our <a href="warranty.html">warranty</a> page.</div>
                         </div>
                     </div>
                                         <div class="accordion-item">
@@ -759,49 +763,105 @@
 
 </main>
 
-<footer id="footer" class="ph-footer">
-    <div class="container">
-        <div class="row g-4 g-lg-5 pb-4 pb-lg-5">
-            <div class="col-12 col-lg-5">
-                <a class="logo mb-3 d-inline-block" rel="home" href="index.html" aria-label="Central Car Sales home">
-                                        <img src="assets/logo-light.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120">
-                </a>
-                <p class="mb-4" style="max-width:22rem">Quality used cars in Leeds - warranty, breakdown cover and AA Dealer Promise with every car.</p>
-                <div class="d-flex flex-column gap-2">
-                    <a href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2" style="color:var(--ph-brass-lt)"></i>0113 3181229</a>
-                    <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope me-2" style="color:var(--ph-brass-lt)"></i>ccsleeds2000@hotmail.com</a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2" style="color:var(--ph-brass-lt)"></i>Penraevon Avenue, Leeds LS7 2AU</a>
+<footer id="footer" class="footer-d text-bg-primary-d">
+    <div class="container-fluid g-0">
+        <div class="row g-0">
+            <div class="col-12 col-md-6">
+                <div class="map h-100 p-0">
+                    <iframe class="lazyload h-100 w-100" data-src="https://www.google.com/maps?q=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU&z=15&output=embed" frameborder="0" allowfullscreen title="View Central Car Sales on Google Maps"></iframe>
                 </div>
+            </div>
+            <div class="col-12 col-md-6 d-flex flex-column justify-content-center">
+                <div class="p-4 p-lg-5">
+                    <div class="mb-4">
+                        <a class="logo" rel="home" href="index.html" aria-label="To Homepage"><img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120" class="img-fluid"></a>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-xl-6">
+                            <div class="h5">Contact Us</div>
+                            <div class="d-flex flex-column flex-wrap gap-2">
+                                <div class="vstack gap-2">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" class="d-inline-flex contact-address" target="_blank" rel="noopener">
+                                        <i class="fa-solid fa-fw fa-location-dot flex-shrink-0 me-2 mt-1 text-secondary"></i>
+                                        <span>2 Penraevon Avenue, Leeds LS7 2AU</span>
+                                    </a>
+                                    <a href="tel:01133181229"><i class="fa-solid fa-fw fa-phone text-secondary me-2"></i>0113 3181229</a>
+                                    <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope text-secondary me-2"></i>ccsleeds2000@hotmail.com</a>
+                                </div>
+                                <div class="social" itemscope itemtype="http://schema.org/Organization">
+                                    <meta itemprop="url">
+                                    <a class="btn btn-sm btn-icon fw btn-whatsapp" rel="noopener" target="_blank" href="https://wa.me/+447704470050" title="Message us on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-lg fa-fw fa-whatsapp"></i></a>
+                                    <a itemprop="sameAs" class="btn btn-sm btn-icon fw btn-facebook" rel="me noopener" target="_blank" href="https://www.facebook.com/CentralCarSalesLeeds" title="Visit us on Facebook" aria-label="Facebook"><i class="fa-brands fa-lg fa-fw fa-square-facebook"></i></a>
+                                </div>
                             </div>
-
-            <div class="col-6 col-lg-3">
-                <div class="ph-f-title">Explore</div>
-                <ul>
-                    <li><a href="stock.html">Cars for Sale</a></li>
-                    <li><a href="finance.html">Finance</a></li>                    <li><a href="warranty.html">Warranty</a></li>
-                    <li><a href="sell-your-car.html">Sell Your Car</a></li>
-                    <li><a href="buyers-guide.html">Buyers Guide</a></li>
-                    <li><a href="reviews.html">Reviews</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="opening-hours">
+                                <div class="department-hours mb-2">
+                                    <div class="is-open-container">
+                                                                                <div class="is-open p-1 fw-bold px-3 rounded text-uppercase rounded-bottom-0 d-inline-block bg-opacity-100 text-bg-secondary">We are Open</div>
+                                                                            </div>
+                                    <div class="vstack gap-3 my-3 small">
+                                        <div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Monday - Friday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Saturday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Sunday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div>                                        <p class="small opacity-75 mb-0">Viewing by appointment only.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="divider border-bottom my-4"></div>
+                    <div class="vstack gap-3">
+                        <p class="small lh-lg mb-0">
+                            <span>Central Car Sales Leeds Limited</span>
+                            <span><text class="mx-2">|</text>FCA No. 816529</span>                                                    </p>
+                                                <p class="small lh-lg mb-0">
+                            <span>Central Car Sales Leeds Limited</span><text class="mx-2">|</text>                            Registered in England &amp; Wales No. 11272689                        </p>
+                                                <p class="small lh-lg mb-0 opacity-75">
+                            Central Car Sales Leeds Limited is authorised and regulated by the Financial Conduct Authority for consumer credit activities. Our firm reference number is 816529 &mdash; you can check this on the Financial Services Register at www.fca.org.uk/register. We act as a credit broker, not a lender, and introduce customers to a limited number of lenders to provide finance options including Hire Purchase (HP) and Personal Contract Purchase (PCP). We do not offer independent financial advice. We may receive a commission from the lender for introducing you to them, which may be a fixed fee or a percentage of the amount borrowed and may influence the interest rate or other terms offered to you. You will be told the amount of commission we receive before you enter into the agreement, where required. Finance is subject to status and affordability. Applicants must be aged 18 or over and a UK resident. Guarantees and indemnities may be required. Terms and conditions apply.
+                        </p>
+                        <p class="small lh-lg mb-0">
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="faq.html">FAQ</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="buyers-guide.html">Buyers Guide</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="privacy.html">Privacy Policy</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="complaints-policy.html">Complaints Policy</a>
+                            <text class="mx-2">|</text>
+                            <a id="show-cookie-popup" class="cursor-pointer link-underline-secondary link-offset-3" aria-label="Open Cookie Preferences">Cookie Preferences</a>
+                        </p>
+                        <p class="small lh-lg mb-0">&copy; 2026 Central Car Sales Leeds Limited. All rights reserved.</p>
+                    </div>
+                </div>
             </div>
-
-            <div class="col-6 col-lg-4">
-                <div class="ph-f-title">Opening Hours</div>
-                                <div class="ph-badge-open mb-3"><span class="d"></span>Open now</div>
-                                <ul class="ph-hours" style="color:rgba(255,255,255,.7)">
-                    <li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Monday - Friday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li><li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Saturday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li><li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Sunday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li>                </ul>
-                <p class="small mt-3 mb-0" style="color:rgba(255,255,255,.45)">Viewing by appointment is always welcome &mdash; call ahead and we will have the car ready.</p>
-            </div>
-
         </div>
-
-                <div id="footer-makes" class="border-top py-4 d-print-none">
+        <div id="directions">
+            <div class="divider border-bottom my-4"></div>
+            <div class="row directions text-center g-0 py-3">
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M83.7 24c-4.1 0-8.2 0-12.4 0-2.2 11-4.3 22-6.5 33 5.9 0 11.9 0 17.8 0 .5-11 .8-22 1.1-33zM15.8 65.2c0 3.6 0 7.2 0 10.7 4 0 7.9 0 11.9 0 2.6.1 4.7 2.5 4.6 5 0 4.4 0 8.7 0 13.1 3.4 0 6.8 0 10.3 0 1.1-4.8 2-9.5 3.1-14.3.5-2.3 2.7-4 5-3.9 13.1 0 65.6 0 78.7 0 2.3-.1 4.6 1.6 5 3.9 1.1 4.8 2 9.5 3.1 14.3 3.4 0 6.8 0 10.3 0 0-4.4 0-8.7 0-13.1-.1-2.5 2.1-4.9 4.6-5 4-.1 7.9 0 11.9 0 0-3.6 0-7.2 0-10.7-24.8 0-123.8 0-148.5 0zM45.3 156c11.4 0 22.9 0 34.3 0 .7-23.7 1.5-47.3 2.2-71-7.5 0-15 0-22.5 0-4.6 23.7-9.3 47.3-14 71zM115.1 57c-2.2-11-4.3-22-6.5-33-4.1 0-8.2 0-12.4 0 .3 11 .6 22 1 33 6.1 0 12 0 17.9 0zM98.2 85c.7 23.7 1.5 47.3 2.2 71 11.4 0 22.9 0 34.3 0-4.7-23.7-9.3-47.3-14-71-7.5 0-15 0-22.5 0z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>10 minutes</b> <div class="fs-5">Leeds city centre</div></div>
+                </div>
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M76.7 37.6H37.3v.2l55 25.2H7v17.2h85.8L51 100.3H7v16.9h44l52.3 25.2h39.1l-54.9-25.2H173v-16.9H87.5l41.8-20.4H173V62.8h-44z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>15 minutes</b> <div class="fs-5">Leeds Paragon</div><small>(rail and bus)</small></div>
+                </div>
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M97.3 134.3v-33l57.8 20.9v-16.5L97.3 72.2V31.4c0-4.2-3.4-7.5-7.5-7.5-4.2 0-7.5 3.4-7.5 7.5v41.1L25 105.9v16.3l57.3-20.5v33l-12 9v12.5l19.6-6.2 21.5 6v-11.1l-14.1-10.6z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>30 minutes</b> <div class="fs-5">Humberside Airport</div></div>
+                </div>
+            </div>
+        </div>
+                <div id="footer-makes" class="border-top border-white border-opacity-10 py-4 d-print-none">
             <div class="row g-0">
-                <div class="col-12">
-                    <div class="ph-f-title mb-3">Makes in stock</div>
-                    <ul class="list-unstyled row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 mb-0">
+                <div class="col-12 col-lg-10 mx-auto px-4">
+                    <h2 class="h5 mb-3 text-center">Manufacturers we have cars for sale in stock</h2>
+                    <ul class="list-unstyled row row-cols-1 row-cols-md-3 g-2 mb-0">
                                                 <li class="col">
                             <a class="d-flex align-items-center gap-2" href="stock.html?make=Land+Rover">
                                 <span class="make-count">11</span>
@@ -938,68 +998,41 @@
                 </div>
             </div>
         </div>
-        
-        <div class="ph-legal py-4">
-            <p class="mb-2">
-                <span>Central Car Sales Leeds</span>
-                <span><text class="mx-2">|</text>FCA No. 816529</span>                                <span><text class="mx-2">|</text>Central Car Sales Leeds</span><span><text class="mx-2">|</text>Registered in England &amp; Wales No. 11272689</span>            </p>
-                        <p class="mb-2">Central Car Sales Leeds is authorised and regulated by the Financial Conduct Authority for consumer credit activities. Our firm reference number is 816529 &mdash; you can check this on the Financial Services Register at www.fca.org.uk/register. We act as a credit broker, not a lender, and introduce customers to a limited number of lenders to provide finance options including Hire Purchase (HP) and Personal Contract Purchase (PCP). We do not offer independent financial advice. We may receive a commission from the lender for introducing you to them, which may be a fixed fee or a percentage of the amount borrowed and may influence the interest rate or other terms offered to you. You will be told the amount of commission we receive before you enter into the agreement, where required. Finance is subject to status and affordability. Applicants must be aged 18 or over and a UK resident. Guarantees and indemnities may be required. Terms and conditions apply.</p>
-                        <p class="mb-0">
-                <a href="faq.html">FAQ</a>
-                <text class="mx-2">|</text>
-                <a href="buyers-guide.html">Buyers Guide</a>
-                <text class="mx-2">|</text>
-                <a href="privacy.html">Privacy Policy</a>
-                <text class="mx-2">|</text>
-                <a href="complaints-policy.html">Complaints Policy</a>
-                <text class="mx-2">|</text>
-                <a id="show-cookie-popup" class="cursor-pointer" aria-label="Open Cookie Preferences">Cookie Preferences</a>
-            </p>
-        </div>
-
-        <div class="ph-bar-bottom d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
-            <div>&copy; 2026 Central Car Sales Leeds. All rights reserved.</div>
-            <div><p class="small lh-lg mb-0">Stock managed with <a class="link-underline-secondary link-offset-2" href="https://carro.systems" rel="noopener">Carro</a>.</p></div>
-        </div>
-    </div>
+            </div>
 </footer>
 
-<div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 border border-end-0 fw-bold">
-    <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm no-gradient text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-xl"></i></a>
-    <a class="vstack align-items-center text-decoration-none" title="Find Us" href="contact.html#map">
-        <span class="btn btn-icon btn-sm btn-secondary"><i class="fa-solid fa-location-dot"></i></span>
+<div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 text-bg-background border border-end-0 rounded-start fw-bold">
+    <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm rounded-circle no-gradient btn-transparent text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-2xl"></i></a>
+    <a class="vstack align-items-center" title="Find Us" href="contact.html#map">
+        <span class="btn btn-icon btn-sm rounded-circle btn-secondary-d"><i class="fa-solid fa-location-dot fa-lg"></i></span>
         <div class="small">Find Us</div>
     </a>
-    <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center text-decoration-none" title="Search our stock">
-        <span class="btn btn-icon btn-sm btn-primary"><i class="fa-solid fa-search"></i></span>
+    <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center" title="Search our stock">
+        <span class="btn btn-icon btn-sm rounded-circle btn-primary"><i class="fa-solid fa-search fa-lg"></i></span>
         <div class="small">Search</div>
     </a>
-    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/+447704470050" class="vstack align-items-center text-decoration-none" title="Chat with Central Car Sales via WhatsApp">
-        <span class="btn btn-icon btn-sm btn-whatsapp"><i class="fa-brands fa-whatsapp"></i></span>
+    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/+447704470050" class="vstack align-items-center" title="Chat with Central Car Sales via WhatsApp">
+        <span class="btn btn-icon btn-sm btn-whatsapp rounded-circle"><i class="fa-brands fa-whatsapp fa-lg"></i></span>
         <div class="small">Chat</div>
     </a>
 </div>
 
-<div id="fixed-mobile-btns" class="sticky-bottom justify-content-evenly d-xl-none bottom-0 start-0 d-flex w-100 border-top py-2 z-index-10">
+<div id="fixed-mobile-btns" class="sticky-bottom justify-content-evenly d-xl-none bottom-0 start-0 d-flex w-100 text-bg-background border-top py-2 z-index-10">
     <a href="stock.html" data-jump-filters title="Filter our stock by make, model and price" class="text-center px-2 py-1 col lh-1">
         <i class="fa-solid fa-filter d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Filter Results</small>
     </a>
-        <a href="finance.html" title="Adjust your finance" class="text-center px-2 py-1 border-start col lh-1">
+    <a href="finance.html" title="Adjust your finance" class="text-center px-2 py-1 border-start col lh-1">
         <i class="fa-solid fa-calculator d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Adjust Finance</small>
     </a>
-        <a href="tel:+441133181229" title="Call Central Car Sales" class="text-center px-2 py-1 border-start col lh-1">
-        <i class="fa-solid fa-phone d-block fa-sm lh-1 mb-1"></i>
-        <small class="lh-1 opacity-75">Call Us</small>
-    </a>
 </div>
 
-<div id="cookie-consent-banner" class="d-print-none card shadow m-1 p-3 position-fixed bottom-0 start-0" role="alert">
+<div id="cookie-consent-banner" class="d-print-none card text-bg-primary-d shadow m-1 p-3 position-fixed bottom-0 start-0" role="alert">
     <div class="h5">Cookie settings</div>
-    <p>This website uses cookies to ensure you get the best experience on our website.<br><a href="privacy.html">Learn More.</a></p>
+    <p>This website uses cookies to ensure you get the best experience on our website.<br><a class="link-underline-secondary link-offset-3" href="privacy.html">Learn More.</a></p>
     <div class="d-grid gap-2 d-flex flex-column flex-sm-row mb-2">
-        <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#cookieModal"><i class="fa-solid fa-sliders me-1"></i>Cookie Preferences</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#cookieModal"><i class="fa-solid fa-sliders me-1"></i>Cookie Preferences</button>
         <button id="accept-all-cookies" class="cookie-consent-button btn btn-sm btn-secondary">Accept All</button>
     </div>
 </div>
@@ -1016,7 +1049,7 @@
                 <ul>
                     <li>They make websites work better: Cookies can help websites remember things you've done on previous visits.</li>
                     <li>They personalise your experience: Cookies can be used to show you content relevant to your interests and browsing habits.</li>
-                    <li>They provide website analytics: Websites can use cookies to understand how your site visitors behave, helping them improve your experience.</li>
+                    <li>They provide website analytics: Websites can use cookies to understand how visitors use their site, helping them improve your experience.</li>
                 </ul>
                 <div class="h6">It's important to note:</div>
                 <p>Cookies typically don't store personal information that identifies you directly (like your name or email address).</p>
@@ -1035,10 +1068,11 @@
     </div>
 </div>
 
-<script src="assets/vendor/bootstrap.bundle.min.js?v=1793377866"></script>
-<script src="assets/vendor/lazyload.min.js?v=1793377866"></script>
+<script src="assets/vendor/bootstrap.bundle.min.js?v=1796211337"></script>
+<script src="assets/vendor/swiper-bundle.min.js?v=1796211337"></script>
+<script src="assets/vendor/lazyload.min.js?v=1796211337"></script>
 
-<script src="js/site.js?v=1796163517"></script>
+<script src="js/site.js?v=1796211337"></script>
 
 <div style="position:fixed;right:14px;bottom:14px;z-index:99999;background:#7a0c0c;color:#fff;font:500 12px/1.4 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;padding:8px 12px;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.35);opacity:.94">Preview build &middot; Digital Sales Consultants</div>
 </body>

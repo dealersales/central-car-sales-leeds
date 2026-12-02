@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-template="parkside-southcoates">
 <head>
     <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,26 +19,23 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <link rel="dns-prefetch" href="https://stockimages.lon1.cdn.digitaloceanspaces.com">
-    <!-- Self-hosted brand fonts -->
+    <!-- Self-hosted brand font -->
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/muli-latin.woff2" crossorigin>
-    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-latin.woff2" crossorigin>
     <!-- Header logo: the first image painted once the splash has faded -->
     <link rel="preload" as="image" href="assets/logo.png" fetchpriority="high">
         <!-- Bootstrap CSS -->
-    <link href="assets/vendor/bootstrap.min.css?v=1793377866" rel="stylesheet">
+    <link href="assets/vendor/bootstrap.min.css?v=1796211337" rel="stylesheet">
     <!-- Critical CSS -->
-    <link href="css/critical.css?v=1796163517" rel="stylesheet">
+    <link href="css/critical.css?v=1796211459" rel="stylesheet">
     <!-- Custom Styles -->
-    <link href="css/style.css?v=1793957662" rel="stylesheet">
-    <!-- Central Car Sales theme skin (loaded last so it wins) -->
-    <link href="css/theme-central.css?v=1796163816" rel="stylesheet">
+    <link href="css/style-central.css?v=1796211646" rel="stylesheet">
     <!-- Font Awesome (core + solid + brands only) -->
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" onload="this.rel='stylesheet'">
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" onload="this.rel='stylesheet'">
         <!-- Swiper -->
-    <link rel="preload" as="style" onload="this.rel='stylesheet'" href="assets/vendor/swiper-bundle.min.css?v=1793377866">
-            <link href="css/print.css?v=1793281346" rel="stylesheet" media="print">
+    <link rel="preload" as="style" onload="this.rel='stylesheet'" href="assets/vendor/swiper-bundle.min.css?v=1796211337">
+            <link href="css/print.css?v=1796211337" rel="stylesheet" media="print">
         <!-- Open Graph -->
     <meta property="og:type" content="product">
     <meta property="og:title" content="Used Land Rover Range Rover Evoque for Sale in Leeds | Central Car Sales">
@@ -65,11 +62,10 @@
                 "logo": "assets/logo.png",
                 "telephone": "++447704470050",
                 "email": "ccsleeds2000@hotmail.com",
-                                "priceRange": "£4,995-£19,995",                "address": {"@type": "PostalAddress", "streetAddress": "Penraevon Avenue", "addressLocality": "Leeds", "addressRegion": "West Yorkshire", "postalCode": "LS7 2AU", "addressCountry": "GB"},
-                                "geo": {"@type": "GeoCoordinates", "latitude": 53.8127, "longitude": -1.5354},
+                                "priceRange": "£4,995-£19,995",                "address": {"@type": "PostalAddress", "streetAddress": "2 Penraevon Avenue", "addressLocality": "Leeds", "addressRegion": "West Yorkshire", "postalCode": "LS7 2AU", "addressCountry": "GB"},
                                 "hasMap": "https://www.google.com/maps/search/?api=1&query=Central%20Car%20Sales%20Leeds%20LS7%202AU",
                 "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"18:00"}],
-                "sameAs": []            },
+                "sameAs": ["https://www.facebook.com/CentralCarSalesLeeds"]            },
             {
                 "@type": "WebSite",
                 "@id": "/#website",
@@ -91,13 +87,9 @@
     </script>
     <script type="application/ld+json">{
     "@context": "https://schema.org",
-    "@type": [
-        "Product",
-        "Car"
-    ],
-    "name": "2020 Land Rover Range Rover Evoque 2.0 D150 MHEV S Auto 4WD Euro 6 (ss) 5dr",
-    "description": "6 month Warranty Ultimate package part and Labour Nationwide Included +6 month breakdown cover + home start included , New Service and 12 MONTH MOT,2 Keys ,very Clean car inside and out Excellent Condition Drive Perfect  ,delivery available nationwideThis 2020 Land Rover Range Rover Evoque D150 S presents with remarkably low mileage for its year, having covered just 37,469 miles. This Four Wheel Drive model, equipped with a 2.0L Diesel Engine and meeting Euro 6 emission standards, boasts a sophisticated S trim. Its striking appearance is enhanced by the Black Exterior Pack and 20 inch 5 Split Spoke Style 5079 Gloss Black Alloy Wheels. Inside, you will find a luxurious Light Oyster Sloth headlining and 16 way Heated Electric Memory Front Seats, ensuring comfort for every journey.Further enhancing the driving experience are the practicalities of Two Zone Climate Control with Second Row Vents and Temperature Control, allowing for personalised comfort for all occupants. The Evoque also benefits from low CO2 emissions, a highlight that signifies its efficiency compared to other vehicles in its class. This combination of desirable features and excellent provenance makes this Range Rover Evoque a compelling choice.",
-    "url": "http://centralcarsalesleeds.co.uk/vehicle/2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2",
+    "@type": "Vehicle",
+    "name": "Land Rover Range Rover Evoque 2.0 D150 MHEV S Auto 4WD Euro 6 (ss) 5dr",
+    "url": "http://www.centralcarsalesleeds.co.uk/vehicle/2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2",
     "image": [
         "https://stockimages.lon1.cdn.digitaloceanspaces.com/4068606.jpg",
         "https://stockimages.lon1.cdn.digitaloceanspaces.com/4068607.jpg",
@@ -118,7 +110,7 @@
     "vehicleModelDate": "2020",
     "mileageFromOdometer": {
         "@type": "QuantitativeValue",
-        "value": 37469,
+        "value": "37469",
         "unitCode": "SMI"
     },
     "vehicleTransmission": "Automatic",
@@ -127,19 +119,14 @@
     "bodyType": "SUV",
     "vehicleEngine": {
         "@type": "EngineSpecification",
-        "engineDisplacement": {
-            "@type": "QuantitativeValue",
-            "value": 2,
-            "unitCode": "LTR"
-        }
+        "engineDisplacement": "1999"
     },
     "offers": {
         "@type": "Offer",
-        "price": 16930,
+        "price": "16930.00",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/UsedCondition",
-        "url": "http://centralcarsalesleeds.co.uk/vehicle/2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2",
+        "url": "http://www.centralcarsalesleeds.co.uk/vehicle/2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2",
         "seller": {
             "@type": "AutoDealer",
             "name": "Central Car Sales"
@@ -148,7 +135,7 @@
 }</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"/"},{"@type":"ListItem","position":2,"name":"Used Cars for Sale","item":"/stock.php"},{"@type":"ListItem","position":3,"name":"Used Land Rover","item":"/stock.php?make=Land+Rover"},{"@type":"ListItem","position":4,"name":"2020 Land Rover Range Rover Evoque 2.0 D150 MHEV S Auto 4WD Euro 6 (ss) 5dr"}]}</script><script>try{localStorage.setItem("consentMode",JSON.stringify({granted:false,analytics:false,preferences:false,marketing:false}));}catch(e){}</script>
     <meta name="robots" content="noindex,nofollow,noarchive">
 </head>
-<body itemscope itemtype='https://schema.org/WebPage' class='Page '>
+<body itemscope itemtype='https://schema.org/WebPage' class='Page fixed-header'>
 <a class="skip-link" href="#page-main">Skip to main content</a>
 <div id="top"></div>
 
@@ -166,79 +153,87 @@
         })();
 </script>
 
-<header id="header" class="ph-header">
-        <div class="ph-topbar d-none d-lg-block">
-        <div class="container d-flex justify-content-between align-items-center py-2">
-            <div class="d-flex align-items-center">
-                <a href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2"></i>Leeds, West Yorkshire</a>
-                <span class="ph-sep"></span>
-                                <span><span class="ph-dot"></span>Open now &middot; 10:00 am - 06:00 pm</span>
-            </div>
-            <div class="d-flex align-items-center">
-                <a href="sell-your-car.html">Sell your car</a>
-                <span class="ph-sep"></span><a href="finance.html">Finance available</a>                <span class="ph-sep"></span>
-                <a href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2"></i>0113 3181229</a>
-            </div>
-        </div>
-    </div>
-
-    <div class="ph-bar">
-        <div class="container d-flex align-items-center justify-content-between gap-2">
-            <button class="ph-burger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Open menu">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
-            </button>
-
-            <a class="logo py-2" rel="home" href="index.html" aria-label="Central Car Sales home">
-                <img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120">
-            </a>
-
-            <nav class="ph-nav d-none d-lg-flex align-items-center mx-auto" aria-label="Main navigation">
-                <a class="" href="index.html">Home</a>
-                <a class=" active" href="stock.html">Cars for Sale</a>
-                                <a class="" href="finance.html">Finance</a>
-                                <a class="" href="sell-your-car.html">Sell Your Car</a>
-                <a class="" href="warranty.html">Warranty</a>
-                <a class="" href="about-us.html">About</a>
-                <a class="" href="reviews.html">Reviews</a>
-                <a class="" href="contact.html">Contact</a>
-            </nav>
-
-            <div class="d-none d-lg-flex align-items-center gap-3">
-                <a class="ph-phone" href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone"></i>0113 3181229</a>
-                <a class="btn btn-secondary btn-sm" href="stock.html">View Stock</a>
-            </div>
-
-            <a class="ph-phone d-lg-none" href="tel:+441133181229" aria-label="Call Central Car Sales"><i class="fa-solid fa-fw fa-phone"></i></a>
-        </div>
-    </div>
-
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-        <div class="offcanvas-header">
-            <h2 class="offcanvas-title h4" id="offcanvasNavbarLabel">Menu</h2>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-        </div>
-        <div class="offcanvas-body">
-            <ul class="navbar-nav mb-4">
-                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="stock.html" class="nav-link active">Cars for Sale</a></li>
-                                <li class="nav-item"><a href="finance.html" class="nav-link">Finance</a></li>
-                                <li class="nav-item"><a href="sell-your-car.html" class="nav-link">Sell Your Car</a></li>
-                <li class="nav-item"><a href="warranty.html" class="nav-link">Warranty</a></li>
-                <li class="nav-item"><a href="about-us.html" class="nav-link">About Us</a></li>
-                <li class="nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
-                <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
-                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
-            </ul>
-            <a class="btn btn-secondary w-100 mb-2" href="stock.html">View Stock</a>
-            <a class="btn btn-outline-secondary w-100 mb-4" href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2"></i>0113 3181229</a>
-            <div class="small" style="color:var(--ph-muted)">Penraevon Avenue, Leeds LS7 2AU</div>
-            <div class="small" style="color:var(--ph-muted)">10:00 am - 06:00 pm</div>
+<header id="header" class="header-c mx-auto fixed-top">
+    <div id="nav">
+        <div class="container py-3 d-flex gap-1 justify-content-center justify-content-lg-between align-items-center flex-lg-row">
+            <div class="text-start d-none d-lg-flex header-info flex-grow-1 flex-basis-0">
+                <div id="header-ratings" class="ratings-wrap">
+                    <div class="ratings text-center d-flex gap-4 align-items-center flex-wrap">
+                                                <div class="d-flex align-items-center gap-2 text-white text-start">
+                            <i class="fa-solid fa-location-dot fa-2x text-secondary"></i>
+                            <span><strong class="d-block">Local dealer</strong><small class="opacity-75">Leeds &amp; West Yorkshire</small></span>
+                        </div>
                     </div>
+                </div>
+            </div>
+
+            <div class="text-center logo-wrap">
+                <a class="logo" rel="home" href="index.html" aria-label="To Homepage"><img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120" class="img-fluid"></a>
+            </div>
+
+            <div class="text-end d-none d-lg-flex gap-3 flex-column header-info flex-grow-1 flex-basis-0 fw-bold">
+                <div class="d-flex align-items-center gap-3 justify-content-end">
+                    <a href="tel:01133181229"><i class="fa-solid fa-fw fa-phone text-secondary me-2"></i>0113 3181229</a>
+                    <div class="vr"></div>
+                    <a href="https://wa.me/+447704470050" target="_blank" rel="noopener"><i class="fa-brands fa-fw fa-whatsapp text-secondary me-2"></i>WhatsApp</a>
+                </div>
+                <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope text-secondary me-2"></i>ccsleeds2000@hotmail.com</a>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg p-0">
+            <div class="container-fluid p-0">
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header bg-secondary-d">
+                        <h5 class="offcanvas-title h3" id="offcanvasNavbarLabel">Navigate</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body text-bg-secondary justify-content-lg-center text-start text-lg-center">
+                        <ul class="navbar-nav h-100">
+                            <li class="Home nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                            <li class="Stock nav-item active"><a href="stock.html" class="nav-link">Cars</a></li>
+                            <li class="Finance nav-item"><a href="finance.html" class="nav-link">Finance</a></li>
+                            <li class="Warranty nav-item"><a href="warranty.html" class="nav-link">Warranty</a></li>
+                            <li class="SellYourCar nav-item"><a href="sell-your-car.html" class="nav-link">Sell Your Car</a></li>
+                            <li class="Reviews nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
+                            <li class="FAQ nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                            <li class="AboutUs nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+                            <li class="ContactUs nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                            <li class="d-lg-none nav-item mt-auto"><a href="tel:01133181229" class="nav-link d-flex justify-content-between">Call Us: <strong class="ms-auto">0113 3181229</strong></a></li>
+                            <li class="d-lg-none nav-item text-center">
+                                <div class="nav-link">
+                                    <div class="social" itemscope itemtype="http://schema.org/Organization">
+                                        <meta itemprop="url">
+                                        <a class="btn btn-sm btn-icon fw btn-whatsapp" rel="noopener" target="_blank" href="https://wa.me/+447704470050" title="Message us on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-lg fa-fw fa-whatsapp"></i></a>
+                                        <a itemprop="sameAs" class="btn btn-sm btn-icon fw btn-facebook" rel="me noopener" target="_blank" href="https://www.facebook.com/CentralCarSalesLeeds" title="Visit us on Facebook" aria-label="Facebook"><i class="fa-brands fa-lg fa-fw fa-square-facebook"></i></a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div id="details-bar-mobile" class="py-2 border-top text-bg-secondary d-lg-none">
+        <div class="container-fluid">
+            <div class="d-flex gap-3 align-items-center">
+                <a href="tel:01133181229" class="fw-bold"><i class="fa-solid fa-fw fa-sm fa-phone text-white me-2"></i>0113 3181229</a>
+                <a href="https://wa.me/+447704470050" target="_blank" rel="noopener" class="fw-bold d-none d-sm-inline"><i class="fa-brands fa-fw fa-sm fa-whatsapp text-white me-2"></i>WhatsApp</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener" class="d-none d-md-inline fw-bold"><i class="fa-solid fa-fw fa-sm fa-location-dot text-white me-2"></i>2 Penraevon Avenue, Leeds LS7 2AU</a>
+                <div class="ms-auto">
+                    <div class="toggle-menu d-flex d-lg-none gap-1 align-items-center">
+                        <a class="btn btn-black btn-icon" role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" aria-expanded="false" aria-label="Search our stock"><i class="fa-solid fa-search" aria-hidden="true"></i></a>
+                        <a class="btn btn-secondary-d btn-icon menu-toggle" role="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false" aria-label="Open menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </header>
 
-
-
+<div class="header-spacer"></div>
 
 <!-- Search Offcanvas -->
 <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
@@ -1015,9 +1010,9 @@
                     <div class="vstack gap-2">
                         <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#vehicleEnquiryModal">Enquire now</button>
                         <a class="btn btn-primary-l" href="sell-your-car.html?id=8a4296bb9ebc2aea019ec0a53b1d7ca2">Part Exchange</a>
-                                                <a class="btn btn-whatsapp text-white" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=I%20am%20interested%20in%20this%202020+Land+Rover+Range+Rover+Evoque:%20https://dealersales.github.io/central-car-sales-leeds%2Fvehicle%2F2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2"><i class="fa-brands fa-whatsapp me-2"></i>Chat</a>
+                                                <a class="btn btn-whatsapp text-white" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=I%20am%20interested%20in%20this%202020+Land+Rover+Range+Rover+Evoque:%20http%3A%2F%2Fwww.centralcarsalesleeds.co.uk%2Fvehicle%2F2020-land-rover-range-rover-evoque-8a4296bb9ebc2aea019ec0a53b1d7ca2"><i class="fa-brands fa-whatsapp me-2"></i>Chat</a>
                                                 <a class="btn btn-outline-secondary d-print-none" onclick="window.print()"><i class="fa-solid fa-print me-2"></i>Print / Save</a>
-                        <a class="btn btn-outline-primary d-print-none" href="tel:+441133181229"><i class="fa-solid fa-phone me-2"></i>0113 3181229</a>
+                        <a class="btn btn-outline-primary d-print-none" href="tel:01133181229"><i class="fa-solid fa-phone me-2"></i>0113 3181229</a>
                     </div>
 
                                     </div>
@@ -2228,13 +2223,13 @@
             </div>
                     </div>
 
-                <!-- Finance calculator -->
+        <!-- Finance calculator -->
                 <div class="mt-4">
             <div class="card">
                 <div class="card-body">
                     <h3 class="mb-3">Apply for Finance</h3>
                     <div id="financecalccw">
-                                            <p class="mb-0">Start an application and we will come straight back with options for this vehicle. <a href="finance.html">Apply for finance</a>, call <a href="tel:+441133181229">0113 3181229</a>, or <a href="contact.html">send us an enquiry</a>.</p>
+                                            <p class="mb-0">Start an application and we will come straight back with options for this vehicle. <a href="finance.html">Apply for finance</a>, call <a href="tel:01133181229">0113 3181229</a>, or <a href="contact.html">send us an enquiry</a>.</p>
                                         </div>
                 </div>
             </div>
@@ -2249,12 +2244,12 @@
             <a class="btn btn-sm btn-outline-secondary" href="stock.html?make=Land+Rover">View all Land Rover cars</a>
         </div>
         <div class="row g-3">
-                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="discovery" data-price="18495" data-mileage="88560" data-year="2018" data-fuel="diesel" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">74 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Discovery in Leeds, West Yorkshire" title="Used Land Rover Discovery in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7446139.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Discovery</span><small class="fs-6 opacity-75 text-truncate">3.0 TD V6 HSE Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>18,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">88,560mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">3L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Land+Rover+Discovery+3.0+TD+V6+HSE+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="range rover evoque" data-price="18430" data-mileage="20437" data-year="2020" data-fuel="petrol" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">72 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" title="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7382157.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Range Rover Evoque</span><small class="fs-6 opacity-75 text-truncate">2.0 P200 MHEV R-Dynamic S Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>18,430</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2020 (20 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">20,437mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2020+Land+Rover+Range+Rover+Evoque+2.0+P200+MHEV+R-Dynamic+S+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="range rover evoque" data-price="9730" data-mileage="67417" data-year="2017" data-fuel="diesel" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">81 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" title="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/6538556.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Range Rover Evoque</span><small class="fs-6 opacity-75 text-truncate">2.0 TD4 Landmark Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>9,730</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">67,417mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+Land+Rover+Range+Rover+Evoque+2.0+TD4+Landmark+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="discovery sport" data-price="10250" data-mileage="62017" data-year="2017" data-fuel="diesel" data-transmission="automatic" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">60 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Discovery Sport in Leeds, West Yorkshire" title="Used Land Rover Discovery Sport in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/6284329.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">2 keys service history</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Discovery Sport</span><small class="fs-6 opacity-75 text-truncate">2.0 TD4 HSE Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>10,250</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">62,017mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+Land+Rover+Discovery+Sport+2.0+TD4+HSE+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html">View car</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                    </div>
+                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="discovery" data-price="18495" data-mileage="88560" data-year="2018" data-fuel="diesel" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">74 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Discovery in Leeds, West Yorkshire" title="Used Land Rover Discovery in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7446139.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Discovery</span><small class="fs-6 opacity-75 text-truncate">3.0 TD V6 HSE Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>18,495</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2018 (18 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">88,560mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">3L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2018+Land+Rover+Discovery+3.0+TD+V6+HSE+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2018-land-rover-discovery-96e5769962bd4de98d6c7073c5bf3210.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="range rover evoque" data-price="18430" data-mileage="20437" data-year="2020" data-fuel="petrol" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">72 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" title="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/7382157.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Range Rover Evoque</span><small class="fs-6 opacity-75 text-truncate">2.0 P200 MHEV R-Dynamic S Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>18,430</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2020 (20 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">20,437mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Petrol</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2020+Land+Rover+Range+Rover+Evoque+2.0+P200+MHEV+R-Dynamic+S+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2020-land-rover-range-rover-evoque-5829e0b18a3147e392544bf20c53e910.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="range rover evoque" data-price="9730" data-mileage="67417" data-year="2017" data-fuel="diesel" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">81 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" title="Used Land Rover Range Rover Evoque in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/6538556.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">6M warranty +new service +2key</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover Range Rover Evoque</span><small class="fs-6 opacity-75 text-truncate">2.0 TD4 Landmark Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>9,730</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">67,417mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+Land+Rover+Range+Rover+Evoque+2.0+TD4+Landmark+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-land-rover-range-rover-evoque-3a7e5e2525c842158b06760557fab792.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                            <div class="col-6 col-md-6 col-lg-3" data-make="land rover" data-model="discovery sport" data-price="10250" data-mileage="62017" data-year="2017" data-fuel="diesel" data-body="suv"><div class="card text-bg-card-l h-100 vehicle"><div class="position-relative"><a href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html"><div class="img"><div class="Badges d-flex gap-1 position-absolute top-0 start-0 p-2 z-3"><span class="bg-secondary text-uppercase text-truncate px-2" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Images">60 <i class="fa-solid fa-images"></i></span></div><img loading="lazy" class="img-fluid" width="640" height="427" alt="Used Land Rover DISCOVERY SPORT in Leeds, West Yorkshire" title="Used Land Rover DISCOVERY SPORT in Leeds, West Yorkshire" src="https://stockimages.lon1.cdn.digitaloceanspaces.com/6284329.jpg"></div></a></div><div class="card-body d-flex h-100 flex-column gap-1 align-items-center"><a class="vstack gap-3" href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html"><div class="h6 opacity-75 border-bottom d-inline-block pb-2 mb-0">2 keys service history</div><h4 class="mb-0 d-flex flex-column"><span class="fs-4 text-truncate mb-1">Land Rover DISCOVERY SPORT</span><small class="fs-6 opacity-75 text-truncate">2.0 TD4 HSE Auto 4WD Euro 6 (ss) 5dr</small></h4><div class="d-flex flex-column mt-auto"><div class="finance-flex h3 text-secondary d-inline-flex align-items-center justify-content-center mb-0"><div class="price"><span class="d-inline-flex lh-1 align-items-center"><text>&pound;</text>10,250</span></div></div></div><ul class="list-unstyled details g-2 row flex-wrap mb-0 w-100"><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2017 (17 reg)</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">62,017mi</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">Automatic</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">2L Diesel</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">SUV</strong></div></li><li class="col-6 col-sm-4"><div class="spec-box text-bg-card-d border border-card-d p-2 d-flex align-items-center gap-1"><strong class="value text-truncate">5 door</strong></div></li></ul></a></div><div class="sl-btns d-flex flex-wrap gap-2 p-2 pt-0"><div><a class="btn btn-whatsapp text-white w-100" target="_blank" rel="noopener" href="https://wa.me/+447704470050?text=Hi%2C+I+am+interested+in+the+2017+Land+Rover+DISCOVERY+SPORT+2.0+TD4+HSE+Auto+4WD+Euro+6+%28ss%29+5dr">Chat</a></div><div><a class="btn btn-reserve w-100" href="2017-land-rover-discovery-sport-08bf50e46d9e4dab932ff0c7d1594679.html">Reserve</a></div><div><a class="btn btn-finance text-white w-100" href="finance.html">Finance</a></div></div></div></div>                    </div>
     </div>
 </section>
 </main>
 
-        <!-- Enquiry Modal -->
+<!-- Enquiry Modal -->
 <div class="modal fade" id="vehicleEnquiryModal" tabindex="-1" aria-labelledby="vehicleEnquiryModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
         <div class="modal-content">
@@ -2380,7 +2375,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="ps-head">
         <div>
             <div class="ps-dealer">Central Car Sales</div>
-            <div class="ps-contact">0113 3181229 &middot; Penraevon Avenue, Leeds LS7 2AU</div>
+            <div class="ps-contact">0113 3181229 &middot; 2 Penraevon Avenue, Leeds LS7 2AU</div>
         </div>
         <div class="ps-ref">Stock ref: 66086</div>
     </div>
@@ -2412,54 +2407,110 @@ document.addEventListener('DOMContentLoaded', function() {
         <p class="ps-note">67 further features listed on our website.</p>
         
     <div class="ps-foot">
-        Every car includes a minimum 6-month warranty, with 12 or 24 months available. Part exchange and finance available.
+        Every car includes a minimum 6-month warranty. Part exchange and finance available.
         Images and details are for guidance; please contact us to confirm specification.
     </div>
 </div>
 
-<footer id="footer" class="ph-footer">
-    <div class="container">
-        <div class="row g-4 g-lg-5 pb-4 pb-lg-5">
-            <div class="col-12 col-lg-5">
-                <a class="logo mb-3 d-inline-block" rel="home" href="index.html" aria-label="Central Car Sales home">
-                                        <img src="assets/logo-light.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120">
-                </a>
-                <p class="mb-4" style="max-width:22rem">Quality used cars in Leeds - warranty, breakdown cover and AA Dealer Promise with every car.</p>
-                <div class="d-flex flex-column gap-2">
-                    <a href="tel:+441133181229"><i class="fa-solid fa-fw fa-phone me-2" style="color:var(--ph-brass-lt)"></i>0113 3181229</a>
-                    <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope me-2" style="color:var(--ph-brass-lt)"></i>ccsleeds2000@hotmail.com</a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" target="_blank" rel="noopener"><i class="fa-solid fa-fw fa-location-dot me-2" style="color:var(--ph-brass-lt)"></i>Penraevon Avenue, Leeds LS7 2AU</a>
+<footer id="footer" class="footer-d text-bg-primary-d">
+    <div class="container-fluid g-0">
+        <div class="row g-0">
+            <div class="col-12 col-md-6">
+                <div class="map h-100 p-0">
+                    <iframe class="lazyload h-100 w-100" data-src="https://www.google.com/maps?q=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU&z=15&output=embed" frameborder="0" allowfullscreen title="View Central Car Sales on Google Maps"></iframe>
                 </div>
+            </div>
+            <div class="col-12 col-md-6 d-flex flex-column justify-content-center">
+                <div class="p-4 p-lg-5">
+                    <div class="mb-4">
+                        <a class="logo" rel="home" href="index.html" aria-label="To Homepage"><img src="assets/logo.png" alt="Central Car Sales" title="Central Car Sales" width="400" height="120" class="img-fluid"></a>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-xl-6">
+                            <div class="h5">Contact Us</div>
+                            <div class="d-flex flex-column flex-wrap gap-2">
+                                <div class="vstack gap-2">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=2%20Penraevon%20Avenue%2C%20Leeds%20LS7%202AU" class="d-inline-flex contact-address" target="_blank" rel="noopener">
+                                        <i class="fa-solid fa-fw fa-location-dot flex-shrink-0 me-2 mt-1 text-secondary"></i>
+                                        <span>2 Penraevon Avenue, Leeds LS7 2AU</span>
+                                    </a>
+                                    <a href="tel:01133181229"><i class="fa-solid fa-fw fa-phone text-secondary me-2"></i>0113 3181229</a>
+                                    <a href="mailto:ccsleeds2000@hotmail.com"><i class="fa-solid fa-fw fa-envelope text-secondary me-2"></i>ccsleeds2000@hotmail.com</a>
+                                </div>
+                                <div class="social" itemscope itemtype="http://schema.org/Organization">
+                                    <meta itemprop="url">
+                                    <a class="btn btn-sm btn-icon fw btn-whatsapp" rel="noopener" target="_blank" href="https://wa.me/+447704470050" title="Message us on WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-lg fa-fw fa-whatsapp"></i></a>
+                                    <a itemprop="sameAs" class="btn btn-sm btn-icon fw btn-facebook" rel="me noopener" target="_blank" href="https://www.facebook.com/CentralCarSalesLeeds" title="Visit us on Facebook" aria-label="Facebook"><i class="fa-brands fa-lg fa-fw fa-square-facebook"></i></a>
+                                </div>
                             </div>
-
-            <div class="col-6 col-lg-3">
-                <div class="ph-f-title">Explore</div>
-                <ul>
-                    <li><a href="stock.html">Cars for Sale</a></li>
-                    <li><a href="finance.html">Finance</a></li>                    <li><a href="warranty.html">Warranty</a></li>
-                    <li><a href="sell-your-car.html">Sell Your Car</a></li>
-                    <li><a href="buyers-guide.html">Buyers Guide</a></li>
-                    <li><a href="reviews.html">Reviews</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+                        </div>
+                        <div class="col-xl-6">
+                            <div class="opening-hours">
+                                <div class="department-hours mb-2">
+                                    <div class="is-open-container">
+                                                                                <div class="is-open p-1 fw-bold px-3 rounded text-uppercase rounded-bottom-0 d-inline-block bg-opacity-100 text-bg-secondary">We are Open</div>
+                                                                            </div>
+                                    <div class="vstack gap-3 my-3 small">
+                                        <div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Monday - Friday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Saturday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div><div class="row g-3"><div class="col-6 days"><div class="day opacity-75">Sunday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></div>                                        <p class="small opacity-75 mb-0">Viewing by appointment only.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="divider border-bottom my-4"></div>
+                    <div class="vstack gap-3">
+                        <p class="small lh-lg mb-0">
+                            <span>Central Car Sales Leeds Limited</span>
+                            <span><text class="mx-2">|</text>FCA No. 816529</span>                                                    </p>
+                                                <p class="small lh-lg mb-0">
+                            <span>Central Car Sales Leeds Limited</span><text class="mx-2">|</text>                            Registered in England &amp; Wales No. 11272689                        </p>
+                                                <p class="small lh-lg mb-0 opacity-75">
+                            Central Car Sales Leeds Limited is authorised and regulated by the Financial Conduct Authority for consumer credit activities. Our firm reference number is 816529 &mdash; you can check this on the Financial Services Register at www.fca.org.uk/register. We act as a credit broker, not a lender, and introduce customers to a limited number of lenders to provide finance options including Hire Purchase (HP) and Personal Contract Purchase (PCP). We do not offer independent financial advice. We may receive a commission from the lender for introducing you to them, which may be a fixed fee or a percentage of the amount borrowed and may influence the interest rate or other terms offered to you. You will be told the amount of commission we receive before you enter into the agreement, where required. Finance is subject to status and affordability. Applicants must be aged 18 or over and a UK resident. Guarantees and indemnities may be required. Terms and conditions apply.
+                        </p>
+                        <p class="small lh-lg mb-0">
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="faq.html">FAQ</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="buyers-guide.html">Buyers Guide</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="privacy.html">Privacy Policy</a>
+                            <text class="mx-2">|</text>
+                            <a class="cursor-pointer link-underline-secondary link-offset-3" href="complaints-policy.html">Complaints Policy</a>
+                            <text class="mx-2">|</text>
+                            <a id="show-cookie-popup" class="cursor-pointer link-underline-secondary link-offset-3" aria-label="Open Cookie Preferences">Cookie Preferences</a>
+                        </p>
+                        <p class="small lh-lg mb-0">&copy; 2026 Central Car Sales Leeds Limited. All rights reserved.</p>
+                    </div>
+                </div>
             </div>
-
-            <div class="col-6 col-lg-4">
-                <div class="ph-f-title">Opening Hours</div>
-                                <div class="ph-badge-open mb-3"><span class="d"></span>Open now</div>
-                                <ul class="ph-hours" style="color:rgba(255,255,255,.7)">
-                    <li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Monday - Friday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li><li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Saturday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li><li class="row g-3"><div class="col-6 days"><div class="day opacity-75">Sunday</div></div><div class="col-6 times"><div class="time text-end fw-bold">10:00 am - 06:00 pm</div></div></li>                </ul>
-                <p class="small mt-3 mb-0" style="color:rgba(255,255,255,.45)">Viewing by appointment is always welcome &mdash; call ahead and we will have the car ready.</p>
-            </div>
-
         </div>
-
-                <div id="footer-makes" class="border-top py-4 d-print-none">
+        <div id="directions">
+            <div class="divider border-bottom my-4"></div>
+            <div class="row directions text-center g-0 py-3">
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M83.7 24c-4.1 0-8.2 0-12.4 0-2.2 11-4.3 22-6.5 33 5.9 0 11.9 0 17.8 0 .5-11 .8-22 1.1-33zM15.8 65.2c0 3.6 0 7.2 0 10.7 4 0 7.9 0 11.9 0 2.6.1 4.7 2.5 4.6 5 0 4.4 0 8.7 0 13.1 3.4 0 6.8 0 10.3 0 1.1-4.8 2-9.5 3.1-14.3.5-2.3 2.7-4 5-3.9 13.1 0 65.6 0 78.7 0 2.3-.1 4.6 1.6 5 3.9 1.1 4.8 2 9.5 3.1 14.3 3.4 0 6.8 0 10.3 0 0-4.4 0-8.7 0-13.1-.1-2.5 2.1-4.9 4.6-5 4-.1 7.9 0 11.9 0 0-3.6 0-7.2 0-10.7-24.8 0-123.8 0-148.5 0zM45.3 156c11.4 0 22.9 0 34.3 0 .7-23.7 1.5-47.3 2.2-71-7.5 0-15 0-22.5 0-4.6 23.7-9.3 47.3-14 71zM115.1 57c-2.2-11-4.3-22-6.5-33-4.1 0-8.2 0-12.4 0 .3 11 .6 22 1 33 6.1 0 12 0 17.9 0zM98.2 85c.7 23.7 1.5 47.3 2.2 71 11.4 0 22.9 0 34.3 0-4.7-23.7-9.3-47.3-14-71-7.5 0-15 0-22.5 0z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>10 minutes</b> <div class="fs-5">Leeds city centre</div></div>
+                </div>
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M76.7 37.6H37.3v.2l55 25.2H7v17.2h85.8L51 100.3H7v16.9h44l52.3 25.2h39.1l-54.9-25.2H173v-16.9H87.5l41.8-20.4H173V62.8h-44z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>15 minutes</b> <div class="fs-5">Leeds Paragon</div><small>(rail and bus)</small></div>
+                </div>
+                <div class="col-4">
+                    <svg width="65" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" enable-background="new 0 0 180 180">
+                        <path d="M97.3 134.3v-33l57.8 20.9v-16.5L97.3 72.2V31.4c0-4.2-3.4-7.5-7.5-7.5-4.2 0-7.5 3.4-7.5 7.5v41.1L25 105.9v16.3l57.3-20.5v33l-12 9v12.5l19.6-6.2 21.5 6v-11.1l-14.1-10.6z" class="st0"></path>
+                    </svg>
+                    <div class="fw-normal h4 d-block my-2"><b>30 minutes</b> <div class="fs-5">Humberside Airport</div></div>
+                </div>
+            </div>
+        </div>
+                <div id="footer-makes" class="border-top border-white border-opacity-10 py-4 d-print-none">
             <div class="row g-0">
-                <div class="col-12">
-                    <div class="ph-f-title mb-3">Makes in stock</div>
-                    <ul class="list-unstyled row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 mb-0">
+                <div class="col-12 col-lg-10 mx-auto px-4">
+                    <h2 class="h5 mb-3 text-center">Manufacturers we have cars for sale in stock</h2>
+                    <ul class="list-unstyled row row-cols-1 row-cols-md-3 g-2 mb-0">
                                                 <li class="col">
                             <a class="d-flex align-items-center gap-2" href="stock.html?make=Land+Rover">
                                 <span class="make-count">11</span>
@@ -2596,68 +2647,41 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
             </div>
         </div>
-        
-        <div class="ph-legal py-4">
-            <p class="mb-2">
-                <span>Central Car Sales Leeds</span>
-                <span><text class="mx-2">|</text>FCA No. 816529</span>                                <span><text class="mx-2">|</text>Central Car Sales Leeds</span><span><text class="mx-2">|</text>Registered in England &amp; Wales No. 11272689</span>            </p>
-                        <p class="mb-2">Central Car Sales Leeds is authorised and regulated by the Financial Conduct Authority for consumer credit activities. Our firm reference number is 816529 &mdash; you can check this on the Financial Services Register at www.fca.org.uk/register. We act as a credit broker, not a lender, and introduce customers to a limited number of lenders to provide finance options including Hire Purchase (HP) and Personal Contract Purchase (PCP). We do not offer independent financial advice. We may receive a commission from the lender for introducing you to them, which may be a fixed fee or a percentage of the amount borrowed and may influence the interest rate or other terms offered to you. You will be told the amount of commission we receive before you enter into the agreement, where required. Finance is subject to status and affordability. Applicants must be aged 18 or over and a UK resident. Guarantees and indemnities may be required. Terms and conditions apply.</p>
-                        <p class="mb-0">
-                <a href="faq.html">FAQ</a>
-                <text class="mx-2">|</text>
-                <a href="buyers-guide.html">Buyers Guide</a>
-                <text class="mx-2">|</text>
-                <a href="privacy.html">Privacy Policy</a>
-                <text class="mx-2">|</text>
-                <a href="complaints-policy.html">Complaints Policy</a>
-                <text class="mx-2">|</text>
-                <a id="show-cookie-popup" class="cursor-pointer" aria-label="Open Cookie Preferences">Cookie Preferences</a>
-            </p>
-        </div>
-
-        <div class="ph-bar-bottom d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
-            <div>&copy; 2026 Central Car Sales Leeds. All rights reserved.</div>
-            <div><p class="small lh-lg mb-0">Stock managed with <a class="link-underline-secondary link-offset-2" href="https://carro.systems" rel="noopener">Carro</a>.</p></div>
-        </div>
-    </div>
+            </div>
 </footer>
 
-<div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 border border-end-0 fw-bold">
-    <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm no-gradient text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-xl"></i></a>
-    <a class="vstack align-items-center text-decoration-none" title="Find Us" href="contact.html#map">
-        <span class="btn btn-icon btn-sm btn-secondary"><i class="fa-solid fa-location-dot"></i></span>
+<div id="fixed-btns" class="position-fixed mt-5 d-none d-xl-flex flex-column align-items-center top-50 end-0 gap-2 p-1 px-2 text-bg-background border border-end-0 rounded-start fw-bold">
+    <a id="scroll-to-top" role="button" class="btn btn-icon btn-sm rounded-circle no-gradient btn-transparent text-inherit d-none d-lg-inline-block" data-bs-toggle="tooltip" data-bs-placement="left" title="Jump to top"><i class="fa-solid fa-angle-up fa-2xl"></i></a>
+    <a class="vstack align-items-center" title="Find Us" href="contact.html#map">
+        <span class="btn btn-icon btn-sm rounded-circle btn-secondary-d"><i class="fa-solid fa-location-dot fa-lg"></i></span>
         <div class="small">Find Us</div>
     </a>
-    <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center text-decoration-none" title="Search our stock">
-        <span class="btn btn-icon btn-sm btn-primary"><i class="fa-solid fa-search"></i></span>
+    <a role="button" data-bs-toggle="offcanvas" href="#offcanvasSearch" aria-controls="offcanvasSearch" class="vstack align-items-center" title="Search our stock">
+        <span class="btn btn-icon btn-sm rounded-circle btn-primary"><i class="fa-solid fa-search fa-lg"></i></span>
         <div class="small">Search</div>
     </a>
-    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/+447704470050" class="vstack align-items-center text-decoration-none" title="Chat with Central Car Sales via WhatsApp">
-        <span class="btn btn-icon btn-sm btn-whatsapp"><i class="fa-brands fa-whatsapp"></i></span>
+    <a target="_blank" itemprop="sameAs" rel="me noopener" href="https://wa.me/+447704470050" class="vstack align-items-center" title="Chat with Central Car Sales via WhatsApp">
+        <span class="btn btn-icon btn-sm btn-whatsapp rounded-circle"><i class="fa-brands fa-whatsapp fa-lg"></i></span>
         <div class="small">Chat</div>
     </a>
 </div>
 
-<div id="fixed-mobile-btns" class="sticky-bottom justify-content-evenly d-xl-none bottom-0 start-0 d-flex w-100 border-top py-2 z-index-10">
+<div id="fixed-mobile-btns" class="sticky-bottom justify-content-evenly d-xl-none bottom-0 start-0 d-flex w-100 text-bg-background border-top py-2 z-index-10">
     <a href="stock.html" data-jump-filters title="Filter our stock by make, model and price" class="text-center px-2 py-1 col lh-1">
         <i class="fa-solid fa-filter d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Filter Results</small>
     </a>
-        <a href="finance.html" title="Adjust your finance" class="text-center px-2 py-1 border-start col lh-1">
+    <a href="finance.html" title="Adjust your finance" class="text-center px-2 py-1 border-start col lh-1">
         <i class="fa-solid fa-calculator d-block fa-sm lh-1 mb-1"></i>
         <small class="lh-1 opacity-75">Adjust Finance</small>
     </a>
-        <a href="tel:+441133181229" title="Call Central Car Sales" class="text-center px-2 py-1 border-start col lh-1">
-        <i class="fa-solid fa-phone d-block fa-sm lh-1 mb-1"></i>
-        <small class="lh-1 opacity-75">Call Us</small>
-    </a>
 </div>
 
-<div id="cookie-consent-banner" class="d-print-none card shadow m-1 p-3 position-fixed bottom-0 start-0" role="alert">
+<div id="cookie-consent-banner" class="d-print-none card text-bg-primary-d shadow m-1 p-3 position-fixed bottom-0 start-0" role="alert">
     <div class="h5">Cookie settings</div>
-    <p>This website uses cookies to ensure you get the best experience on our website.<br><a href="privacy.html">Learn More.</a></p>
+    <p>This website uses cookies to ensure you get the best experience on our website.<br><a class="link-underline-secondary link-offset-3" href="privacy.html">Learn More.</a></p>
     <div class="d-grid gap-2 d-flex flex-column flex-sm-row mb-2">
-        <button type="button" class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#cookieModal"><i class="fa-solid fa-sliders me-1"></i>Cookie Preferences</button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#cookieModal"><i class="fa-solid fa-sliders me-1"></i>Cookie Preferences</button>
         <button id="accept-all-cookies" class="cookie-consent-button btn btn-sm btn-secondary">Accept All</button>
     </div>
 </div>
@@ -2674,7 +2698,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <ul>
                     <li>They make websites work better: Cookies can help websites remember things you've done on previous visits.</li>
                     <li>They personalise your experience: Cookies can be used to show you content relevant to your interests and browsing habits.</li>
-                    <li>They provide website analytics: Websites can use cookies to understand how your site visitors behave, helping them improve your experience.</li>
+                    <li>They provide website analytics: Websites can use cookies to understand how visitors use their site, helping them improve your experience.</li>
                 </ul>
                 <div class="h6">It's important to note:</div>
                 <p>Cookies typically don't store personal information that identifies you directly (like your name or email address).</p>
@@ -2693,11 +2717,11 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
 </div>
 
-<script src="assets/vendor/bootstrap.bundle.min.js?v=1793377866"></script>
-<script src="assets/vendor/swiper-bundle.min.js?v=1793377866"></script>
-<script src="assets/vendor/lazyload.min.js?v=1793377866"></script>
+<script src="assets/vendor/bootstrap.bundle.min.js?v=1796211337"></script>
+<script src="assets/vendor/swiper-bundle.min.js?v=1796211337"></script>
+<script src="assets/vendor/lazyload.min.js?v=1796211337"></script>
 
-<script src="js/site.js?v=1796163517"></script>
+<script src="js/site.js?v=1796211337"></script>
 
 <div style="position:fixed;right:14px;bottom:14px;z-index:99999;background:#7a0c0c;color:#fff;font:500 12px/1.4 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;padding:8px 12px;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.35);opacity:.94">Preview build &middot; Digital Sales Consultants</div>
 </body>

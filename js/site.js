@@ -1,4 +1,4 @@
-/* Central Car Sales - Main Site JavaScript (vanilla, no jQuery) */
+/* {{DEALER_NAME}} - Main Site JavaScript (vanilla, no jQuery) */
 document.addEventListener('DOMContentLoaded', function() {
     // Header scroll behaviour
     var onScroll = function() {
@@ -344,7 +344,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // with something a customer can act on.
     (function () {
         var BAD = /API URL|Status Code|Failed to authenticate|your system administrator|Code:\s*\d{5,}/i;
-        var PHONE = '0113 3181229', TEL = '+441133181229';
+        var PHONE = '{{PHONE}}', TEL = '{{PHONE_TEL}}';
         function scrub(el) {
             if (!el) return;
             var text = el.innerText || '';
