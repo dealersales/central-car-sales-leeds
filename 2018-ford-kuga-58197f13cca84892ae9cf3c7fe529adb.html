@@ -2299,41 +2299,44 @@
         <button type="button" class="btn btn-secondary" id="cw-enable-cookies">Enable cookies</button>
     </div>
     <div id="codeweaversplugin" align="center"></div>
-    <script>
-    window.addEventListener('load', function () {
-        if (typeof codeweavers === 'undefined' || !codeweavers.main) return;
-        var vehicle = {
-            identifierType: 'VRM',
-            identifier: "KY18CUV",
-            type: 'CAR',
-            isNew: false,
-            cashPrice: 6930.00,
-            linkBackUrl: "",
-            mileage: 112343        };
-        vehicle.registration = {
-            number: "KY18CUV",
-            date: "2018-03-20"        };
-        vehicle.defaultParameters = {
-            deposit: {
-                defaultValue: 10,
-                defaultType: 'percentage'
-            },
-            term: {
-                defaultValue: 60
-            },
-            annualMileage: {
-                defaultValue: 10000
-            }
-        };
+</div>
+
+<script type="text/javascript" src="https://plugins.codeweavers.app/scripts/v1/platform/finance?ApiKey=hAP556mz7y80kj0Mb5"></script>
+<script>
+(function () {
+    var vehicle = {
+        identifierType: 'VRM',
+        identifier: "KY18CUV",
+        type: 'CAR',
+        isNew: false,
+        cashPrice: 6930.00,
+        linkBackUrl: "" || window.location.origin,
+        mileage: 112343    };
+    vehicle.registration = {
+        number: "KY18CUV",
+        date: "2018-03-20"    };
+    vehicle.defaultParameters = {
+        deposit: { defaultValue: 10, defaultType: 'percentage' },
+        term: { defaultValue: 60 },
+        annualMileage: { defaultValue: 10000 }
+    };
+
+    var tries = 0;
+    function init() {
+        if (typeof codeweavers === 'undefined' || !codeweavers.main) {
+            if (tries++ < 40) { setTimeout(init, 250); }
+            return;
+        }
+        var holder = document.getElementById('codeweaversplugin');
+        if (!holder) return;
         codeweavers.main({
             pluginContentDivId: 'codeweaversplugin',
             vehicle: vehicle
         });
-    });
-    </script>
-    <script type="text/javascript" src="https://plugins.codeweavers.app/scripts/v1/platform/finance?ApiKey=hAP556mz7y80kj0Mb5"></script>
-</div>
-
+    }
+    init();
+})();
+</script>
                                         </div>
                 </div>
             </div>
