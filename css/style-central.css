@@ -114,3 +114,7 @@ header[id^=header]{background-color:#7a0c0c !important}
 
 /* The footer map is lazyloaded; paint the column so the first frame is never a white void. */
 .map{background:#e9ecef}
+
+/* Outline buttons on the dark red panels: red-on-red was invisible. */
+.text-bg-primary-l .btn-outline-secondary,.text-bg-primary-d .btn-outline-secondary{color:#fff;border-color:rgba(255,255,255,.75)}
+.text-bg-primary-l .btn-outline-secondary:hover,.text-bg-primary-d .btn-outline-secondary:hover{background:#fff;color:#b31515;border-color:#fff}
