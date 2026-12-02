@@ -327,6 +327,11 @@
 <script type="text/javascript">
 window.addEventListener('load', function () {
     if (typeof codeweavers === 'undefined' || !codeweavers.ecommerce || !codeweavers.ecommerce.apply) return;
+    // The plugin scrolls the host page to the top as it initialises, which throws the
+    // visitor off the "Apply" link they just followed. Hold scrollTo for a few seconds.
+    var holdScroll = true, realScrollTo = window.scrollTo;
+    window.scrollTo = function () { if (holdScroll) return; return realScrollTo.apply(window, arguments); };
+    setTimeout(function () { window.scrollTo = realScrollTo; holdScroll = false; }, 6000);
     codeweavers.ecommerce.apply.main({
         pluginContentDivId: 'cwapply-form',
         onUserEvent: function (name, data) {

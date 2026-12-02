@@ -2015,6 +2015,10 @@
         }
         var holder = document.getElementById('codeweaversplugin');
         if (!holder) return;
+        // Same as the apply journey: stop the plugin dragging the page to the top.
+        var holdScroll = true, realScrollTo = window.scrollTo;
+        window.scrollTo = function () { if (holdScroll) return; return realScrollTo.apply(window, arguments); };
+        setTimeout(function () { window.scrollTo = realScrollTo; holdScroll = false; }, 6000);
         codeweavers.main({
             pluginContentDivId: 'codeweaversplugin',
             vehicle: vehicle
