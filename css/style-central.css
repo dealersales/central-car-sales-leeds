@@ -149,8 +149,9 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 /* Header ratings: AutoTrader and Google, same arrangement as Parkside. */
 .ratings-wrap .ratings p{font-size:.85rem;font-weight:bold;white-space:nowrap}
 .ratings-wrap .ratings .bkg{width:95px;height:25px}
-.text-autotrader{color:#0d1c3f}
-.text-google{color:#1a73e8}
+/* Review stars read as stars, not as brand colours: amber on the white chip. */
+.ratings-wrap .badge i{color:#f5a623}
+.ratings-wrap .badge .fa-regular{color:#d7d7d7}
 
 /* Nav: the active item was a slightly different red on the red band. Black block,
    white text, so it reads against both the red band and the black header. */
