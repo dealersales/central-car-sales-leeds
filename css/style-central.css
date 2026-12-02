@@ -111,3 +111,6 @@ header[id^=header]{background-color:#7a0c0c !important}
 .review-card{height:100%}
 .review-stars{color:#e8b400;letter-spacing:2px}
 .review-card blockquote{margin:0}
+
+/* The footer map is lazyloaded; paint the column so the first frame is never a white void. */
+.map{background:#e9ecef}
