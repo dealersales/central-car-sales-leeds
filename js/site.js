@@ -366,3 +366,14 @@ document.addEventListener('DOMContentLoaded', function() {
             setTimeout(function () { scrub(el); }, 15000);
         });
     })();
+
+/* Finance application modal: attach the form only when it is opened, so the broker's
+   iframe is not loaded (and does not set cookies) on every page view. */
+(function () {
+    var m = document.getElementById('financeModal');
+    if (!m) return;
+    m.addEventListener('show.bs.modal', function () {
+        var f = m.querySelector('iframe[data-src]');
+        if (f && !f.getAttribute('src')) f.setAttribute('src', f.getAttribute('data-src'));
+    });
+})();

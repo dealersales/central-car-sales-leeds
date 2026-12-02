@@ -255,7 +255,7 @@
                 <p class="lead mb-0">Central Car Sales works with a range of trusted finance providers to help you find a deal that suits your circumstances. Whether you are considering Hire Purchase or PCP finance, we can help.</p>
             </div>
             <div class="col-lg-4">
-                <a class="btn btn-secondary w-100" href="https://apply.carfinance247.co.uk/" target="_blank" rel="noopener">Apply for Finance</a>
+                <a class="btn btn-secondary w-100" href="#financeModal" data-bs-toggle="modal" data-bs-target="#financeModal">Apply for Finance</a>
             </div>
         </div>
         <div class="row g-4">
@@ -304,7 +304,7 @@
                         <h2 class="fs-2 mb-3">Apply for finance</h2>
                         <p class="mb-4">Tell us about yourself and the car you have in mind and we will come back to you with options. No obligation, and it does not affect your credit score to ask.</p>
                         <div class="d-flex flex-wrap gap-2 justify-content-center">
-                            <a class="btn btn-white-red" href="https://apply.carfinance247.co.uk/" target="_blank" rel="noopener">Start your application</a>
+                            <a class="btn btn-white-red" href="#financeModal" data-bs-toggle="modal" data-bs-target="#financeModal">Start your application</a>
                             <a class="btn btn-outline-secondary" href="tel:01133181229"><i class="fa-solid fa-phone me-2"></i>0113 3181229</a>
                         </div>
                     </div>
@@ -658,6 +658,21 @@
     </div>
 </div>
 
+<!-- Finance application, embedded so the customer applies without leaving the site. -->
+<div class="modal fade" id="financeModal" tabindex="-1" aria-labelledby="financeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title fs-5" id="financeModalLabel">Apply for finance</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-0">
+                <iframe data-src="https://app.carro.systems/carro/CarroApp/ExternalModules/financeapp/index.html" title="Car finance application form" style="width:100%;height:75vh;border:0;display:block"></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
 <div class="modal fade" id="cookieModal" tabindex="-1" aria-labelledby="cookieModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
         <div class="modal-content">
@@ -692,7 +707,7 @@
 <script src="assets/vendor/bootstrap.bundle.min.js?v=1796211337"></script>
 <script src="assets/vendor/lazyload.min.js?v=1796211337"></script>
 
-<script src="js/site.js?v=1796211337"></script>
+<script src="js/site.js?v=1796220125"></script>
 
 <div style="position:fixed;right:14px;bottom:14px;z-index:99999;background:#7a0c0c;color:#fff;font:500 12px/1.4 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;padding:8px 12px;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.35);opacity:.94">Preview build &middot; Digital Sales Consultants</div>
 </body>
