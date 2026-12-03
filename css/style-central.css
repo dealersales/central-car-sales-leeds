@@ -239,9 +239,13 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
    invisible: warranty cards, contact rows, the SAF card. White reads on red. */
 .text-bg-primary .text-secondary,.text-bg-primary-l .text-secondary,.text-bg-primary-d .text-secondary,.bg-primary-l .text-secondary,.bg-primary .text-secondary{color:#fff !important}
 
-/* Footer manufacturer index: the stock count is a white box with red text. */
-#footer-makes .make-count{background:#fff !important;color:#d21a1a !important;font-weight:700}
-#footer-makes a:hover .make-count{background:#d21a1a !important;color:#fff !important}
+/* Footer manufacturer index: the stock count is a red box with white text. */
+#footer-makes .make-count{background:#d21a1a !important;color:#fff !important;font-weight:700}
+#footer-makes a:hover .make-count{background:#fff !important;color:#d21a1a !important}
+
+/* Road / rail / airport directions band on the footer, in the accent red. */
+#footer #directions{background:#d21a1a;color:#fff}
+#footer #directions .divider{border-color:rgba(255,255,255,.25) !important}
 
 /* Icons on a light card that happens to sit inside a red panel stay red. */
 .text-bg-primary .text-bg-card .text-secondary,.text-bg-primary-l .text-bg-card .text-secondary,
