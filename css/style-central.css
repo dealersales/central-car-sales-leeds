@@ -222,3 +222,8 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 #footer .social .btn i,#aside .social a i{color:#d21a1a !important}
 #aside .social{display:inline-flex;gap:.4rem;align-items:center}
 #aside .social a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin:0}
+
+@media (max-width:575.98px){
+  #footer .footer-logo{padding:.4rem .7rem}
+  #footer .footer-logo img{height:42px}
+}
