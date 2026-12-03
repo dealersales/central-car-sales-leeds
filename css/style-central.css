@@ -203,8 +203,8 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 
 /* ---- Footer and contact panel polish (Woody, 3 Dec) ---- */
 /* The gold logo washed out on the red footer, so it sits on a white plate. */
-#footer .footer-logo{display:inline-block;background:#fff;border-radius:.75rem;padding:.55rem 1rem;line-height:0}
-#footer .footer-logo img{height:54px;width:auto}
+#footer .footer-logo{display:inline-block;line-height:0}
+#footer .footer-logo img{height:70px;width:auto}
 
 /* Contact glyphs were red on red; white reads on the red panels. */
 #footer .contact-address i,#footer .vstack a i.text-secondary,#aside .contact-address i,#aside .vstack a i.text-secondary{color:#fff !important}
@@ -224,6 +224,13 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 #aside .social a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin:0}
 
 @media (max-width:575.98px){
-  #footer .footer-logo{padding:.4rem .7rem}
-  #footer .footer-logo img{height:42px}
+  #footer .footer-logo img{height:54px}
 }
+
+/* Icons that sit inside a red panel were on the red secondary colour, so they were
+   invisible: warranty cards, contact rows, the SAF card. White reads on red. */
+.text-bg-primary .text-secondary,.text-bg-primary-l .text-secondary,.text-bg-primary-d .text-secondary,.bg-primary-l .text-secondary,.bg-primary .text-secondary{color:#fff !important}
+
+/* Footer manufacturer index: the stock count is a white box with red text. */
+#footer-makes .make-count{background:#fff !important;color:#d21a1a !important;font-weight:700}
+#footer-makes a:hover .make-count{background:#d21a1a !important;color:#fff !important}
