@@ -200,3 +200,25 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 #Images .swiper-wrapper,#Images .swiper-slide{height:100%}
 #Images .swiper-slide{position:relative;overflow:hidden}
 #Images .swiper-slide img{position:absolute;inset:0;left:0;top:0;transform:none;width:100%;height:100%;object-fit:cover;max-width:none}
+
+/* ---- Footer and contact panel polish (Woody, 3 Dec) ---- */
+/* The gold logo washed out on the red footer, so it sits on a white plate. */
+#footer .footer-logo{display:inline-block;background:#fff;border-radius:.75rem;padding:.55rem 1rem;line-height:0}
+#footer .footer-logo img{height:54px;width:auto}
+
+/* Contact glyphs were red on red; white reads on the red panels. */
+#footer .contact-address i,#footer .vstack a i.text-secondary,#aside .contact-address i,#aside .vstack a i.text-secondary{color:#fff !important}
+
+/* Phone number as a white box with red text. */
+.contact-phone{display:inline-flex;align-items:center;gap:.55rem;background:#fff !important;color:#d21a1a !important;font-weight:700;padding:.4rem .9rem;border-radius:.5rem;text-decoration:none;width:fit-content}
+.contact-phone i{color:#d21a1a !important}
+.contact-phone:hover,.contact-phone:focus{background:#ffe9e9 !important;color:#a51212 !important;text-decoration:none}
+
+/* We are Open badge in WhatsApp green. */
+.is-open{background-color:#25d366 !important;color:#fff !important}
+
+/* Social icons: white circle, red glyph. */
+#footer .social .btn,#aside .social a{background:#fff !important;border-color:#fff !important;color:#d21a1a !important}
+#footer .social .btn i,#aside .social a i{color:#d21a1a !important}
+#aside .social{display:inline-flex;gap:.4rem;align-items:center}
+#aside .social a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;margin:0}
