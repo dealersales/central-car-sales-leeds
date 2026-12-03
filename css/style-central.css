@@ -202,12 +202,20 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 #Images .swiper-slide img{position:absolute;inset:0;left:0;top:0;transform:none;width:100%;height:100%;object-fit:cover;max-width:none}
 
 /* ---- Footer and contact panel polish (Woody, 3 Dec) ---- */
-/* The gold logo washed out on the red footer, so it sits on a white plate. */
+/* Black contact panels, as the Autobase build: the original gold logo reads properly on
+   black, and the red accent icons have contrast again instead of vanishing into red. */
+.footer-black,#footer.footer-black{background-color:#0b0b0b !important;color:#fff}
+#aside .card{background-color:#0b0b0b !important;color:#fff}
+#footer .text-secondary,#aside .text-secondary{color:#d21a1a !important}
+#footer .divider,#footer .border-white{border-color:rgba(255,255,255,.12) !important}
+
+/* Section background used on the home page for the driver-types band. */
+.bg-black-l{background-color:#0b0b0b !important;color:#fff}
 #footer .footer-logo{display:inline-block;line-height:0}
 #footer .footer-logo img{height:70px;width:auto}
 
-/* Contact glyphs were red on red; white reads on the red panels. */
-#footer .contact-address i,#footer .vstack a i.text-secondary,#aside .contact-address i,#aside .vstack a i.text-secondary{color:#fff !important}
+/* Contact glyphs: red reads on black. */
+#footer .contact-address i,#footer .vstack a i.text-secondary,#aside .contact-address i,#aside .vstack a i.text-secondary{color:#d21a1a !important}
 
 /* Phone number as a white box with red text. */
 .contact-phone{display:inline-flex;align-items:center;gap:.55rem;background:#fff !important;color:#d21a1a !important;font-weight:700;padding:.4rem .9rem;border-radius:.5rem;text-decoration:none;width:fit-content}
@@ -234,3 +242,7 @@ header[id^=header] .logo-wrap .logo img{padding:2px 0;height:72px;width:auto}
 /* Footer manufacturer index: the stock count is a white box with red text. */
 #footer-makes .make-count{background:#fff !important;color:#d21a1a !important;font-weight:700}
 #footer-makes a:hover .make-count{background:#d21a1a !important;color:#fff !important}
+
+/* Icons on a light card that happens to sit inside a red panel stay red. */
+.text-bg-primary .text-bg-card .text-secondary,.text-bg-primary-l .text-bg-card .text-secondary,
+.text-bg-primary-d .text-bg-card .text-secondary,.bg-primary-l .text-bg-card .text-secondary{color:#d21a1a !important}
