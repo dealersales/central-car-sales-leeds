@@ -366,3 +366,20 @@ document.addEventListener('DOMContentLoaded', function() {
             setTimeout(function () { scrub(el); }, 15000);
         });
     })();
+
+// The header is position:fixed, so the spacer beneath it has to match its real height.
+// critical.css carries the two measured values as a no-JS fallback; this keeps the
+// spacer right when the ratings row wraps or the breakpoint changes.
+(function () {
+    var header = document.querySelector('header.header-c');
+    var spacer = document.querySelector('.header-spacer');
+    if (!header || !spacer) return;
+    function sync() {
+        var h = Math.round(header.getBoundingClientRect().height);
+        if (h > 0) spacer.style.height = h + 'px';
+    }
+    sync();
+    window.addEventListener('load', sync);
+    window.addEventListener('resize', sync);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
+})();

@@ -3,8 +3,8 @@
 
 
 /* {{DEALER_NAME}} PHP additions */
-.header-spacer{height:149px;background:hsl(0,82%,26%)}
-@media(max-width: 991.98px){.header-spacer{height:126px}}
+.header-spacer{height:172px;background:hsl(0,82%,26%)}
+@media(max-width: 991.98px){.header-spacer{height:154px}}
 /* Splash / intro loader */
 .loading{position:fixed;top:0;right:0;left:0;bottom:0;background-color:#000;z-index:9999;pointer-events:none;-webkit-transition:opacity 1s ease;transition:opacity 1s ease}
 .loading .content-wrap{height:100vh;height:100dvh;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
